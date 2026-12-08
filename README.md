@@ -32,10 +32,11 @@ Para publicarla gratis con GitHub Pages: *Settings → Pages → Deploy from a b
    `x = asinh(diferencia / (2 × media))`, `local = media × e^x`, `visitante = media × e^−x`.
 3. **Marcadores**: Poisson con corrección Dixon-Coles (ρ = −0,027) hasta 10-10. De ahí salen el 1X2, los goles, el hándicap asiático y el primer gol.
 4. **Champions**: la fuerza usa los puntos de la fase de liga, el nivel (0,419 por punto de nivel) y la forma en la liga doméstica (×0,556). Ventaja de local: 0,32 goles. Media: 1,55 goles por equipo.
-5. **Descanso**: la primera parte tiene el 45 % de los goles esperados. El descanso/final se reescala para que cuadre con el 1X2 final.
-6. **Córners**: media de la competición, repartida según la diferencia de fuerza (+7 % de reparto por cada gol de diferencia). Binomial negativa con varianza 1,3 × media.
-7. **Tarjetas**: media de amarillas y rojas de la competición. El visitante y el equipo más débil ven más; los partidos igualados, los derbis (+15 %) y un árbitro estricto (+20 %) suben el total. Binomial negativa con varianza 1,35 × media.
-8. **Datos por equipo (Champions y LaLiga)**: cada equipo tiene sus medias de esta temporada, con un peso `partidos / (partidos + 6)`:
+5. **Marcador pronosticado**: si |P(1) − P(2)| < 12 puntos, empate; si no, gana el favorito. Dentro de ese resultado, el marcador más probable. Con los 67 partidos de calibración salen un 22 % de empates (la media del modelo es 23 %) y los acertantes de signo esperados bajan solo del 52,6 % al 49,4 %.
+6. **Descanso**: la primera parte tiene el 45 % de los goles esperados. El descanso/final se reescala para que cuadre con el 1X2 final.
+7. **Córners**: media de la competición, repartida según la diferencia de fuerza (+7 % de reparto por cada gol de diferencia). Binomial negativa con varianza 1,3 × media.
+8. **Tarjetas**: media de amarillas y rojas de la competición. El visitante y el equipo más débil ven más; los partidos igualados, los derbis (+15 %) y un árbitro estricto (+20 %) suben el total. Binomial negativa con varianza 1,35 × media.
+9. **Datos por equipo (Champions y LaLiga)**: cada equipo tiene sus medias de esta temporada, con un peso `partidos / (partidos + 6)`:
    - Champions: córners que saca y amarillas que ve por partido (StatMuse, 5 jornadas). Como los córners ya reflejan la fuerza, el reparto por fuerza baja a +3,5 % por gol.
    - LaLiga: córners totales en sus partidos (APWin) y amarillas por partido (ESPN). El total del partido es `media + (equipo local − media) + (visitante − media)`.
    - Premier, Serie A, Bundesliga y Ligue 1 usan todavía solo la media de la competición.

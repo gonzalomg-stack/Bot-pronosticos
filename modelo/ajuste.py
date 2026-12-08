@@ -35,6 +35,7 @@ def probs_1x2(lh, la, rho, n=11):
 def modelo(a, k, b, H, rho):
     out = []
     for clave, lg in D["leagues"].items():
+        if clave == "champions": continue
         T = {t[0]: t for t in lg["teams"]}
         ppg = [(3 * t[2] + t[3]) / sum(t[2:5]) for t in lg["teams"]]
         m = sum(ppg) / len(ppg)
@@ -64,3 +65,33 @@ if __name__ == "__main__":
     filas = modelo(a, 6, b, H, rho)
     err = [abs(mp[i] - ref[i]) * 100 for mp, ref, _, _ in filas for i in range(3)]
     print(f"{len(filas)} partidos, error medio {sum(err)/len(err):.1f} puntos")
+
+
+def champions(b, c, H, a=0.658, k=6, rho=-0.027):
+    """Champions: puntos en la fase de liga + nivel + forma en la liga doméstica."""
+    dom = {}
+    for clave, lg in D["leagues"].items():
+        if clave == "champions": continue
+        ppg = [(3 * t[2] + t[3]) / sum(t[2:5]) for t in lg["teams"]]; m = sum(ppg) / len(ppg)
+        for t in lg["teams"]:
+            dom[t[0]] = a * ((3 * t[2] + t[3]) - m * sum(t[2:5])) / (sum(t[2:5]) + k)
+    U = D["leagues"]["champions"]; T = {t[0]: t for t in U["teams"]}
+    ppg = [(3 * t[2] + t[3]) / sum(t[2:5]) for t in U["teams"]]; m = sum(ppg) / len(ppg)
+    nm = sum(NIV["champions"].values()) / len(NIV["champions"])
+    def fuerza(i):
+        t = T[i]
+        return a * ((3 * t[2] + t[3]) - m * sum(t[2:5])) / (sum(t[2:5]) + k) + b * (NIV["champions"][i] - nm) + c * dom.get(i, 0)
+    out = []
+    for f in U["fixtures"]:
+        x = math.asinh((fuerza(f[1]) - fuerza(f[2]) + H) / (2 * U["goals"]))
+        out.append((probs_1x2(U["goals"] * math.exp(x), U["goals"] * math.exp(-x), rho), [v / 100 for v in f[3:6]], f[1], f[2]))
+    return out
+
+
+if __name__ == "__main__":
+    pu = lambda q: -sum(sum(r * math.log(max(m, 1e-9)) for m, r in zip(mp, ref)) for mp, ref, _, _ in champions(*q))
+    r = minimize(pu, [0.3, 0.5, 0.27], method="Nelder-Mead")
+    b, c, H = r.x
+    filas = champions(b, c, H)
+    err = [abs(mp[i] - ref[i]) * 100 for mp, ref, _, _ in filas for i in range(3)]
+    print(f"Champions: b={b:.3f} c={c:.3f} H={H:.3f} · {len(filas)} partidos, error medio {sum(err)/len(err):.1f} puntos")

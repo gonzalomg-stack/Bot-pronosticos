@@ -55,7 +55,16 @@ Los parámetros de goles se ajustaron con 67 partidos (49 de liga y 18 de la jor
 
 ## Actualizar los datos
 
-Los datos están dentro de `index.html`, en la constante `DATA` (victorias, empates y derrotas de cada equipo, próxima jornada y medias de goles, córners y tarjetas) y `TIERS` (nivel de plantilla). También se pueden editar desde la propia web, en «Datos y nivel de los equipos»; esos cambios se guardan solo en tu navegador.
+Los datos viven en `modelo/datos.json` (fecha `updated`, victorias, empates y derrotas, próxima jornada, medias y datos por equipo) y `modelo/niveles.json` (nivel de plantilla). `index.html` se genera a partir de `plantilla.html`:
+
+```bash
+python3 modelo/construir.py   # genera index.html con los datos
+python3 modelo/validar.py     # comprueba que todo cuadra
+```
+
+No edites `index.html` a mano: se sobrescribe al construir. Una tarea programada de Claude actualiza los datos cada semana y hace push a `main`.
+
+También se pueden editar los datos desde la propia web, en «Datos y nivel de los equipos»; esos cambios se guardan solo en tu navegador.
 
 `modelo/` contiene una copia de los datos y el script para reajustar los parámetros:
 

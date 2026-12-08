@@ -29,6 +29,12 @@ for clave, L in D["leagues"].items():
     for i, s in L.get("stats", {}).items():
         if i not in ids: errores.append(f"{clave}: stats de equipo desconocido {i}")
         if len(s) != 4 or not isinstance(s[0], int) or s[0] <= 0: errores.append(f"{clave}: stats mal formadas {i} {s}")
+for liga, equipos in D.get("players", {}).items():
+    ids = {t[0] for t in D["leagues"].get(liga, {"teams": []})["teams"]}
+    for eq, lista in equipos.items():
+        if eq not in ids: errores.append(f"players {liga}: equipo desconocido {eq}")
+        for j in lista:
+            if len(j) != 6 or not isinstance(j[0], str) or not (0 < j[1] <= 1): errores.append(f"players {liga} {eq}: jugador mal formado {j}")
 html = (RAIZ / "index.html").read_text(encoding="utf-8")
 for marca in ("__DATA__", "__TIERS__", "__FECHA__"):
     if marca in html: errores.append(f"index.html todavía contiene {marca}: ejecuta modelo/construir.py")

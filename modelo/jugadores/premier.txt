@@ -1,0 +1,204 @@
+## sot
+Erling Haaland|Manchester City|1250|23
+Marcus Tavernier|AFC Bournemouth|1129|19
+Dominic Calvert-Lewin|Leeds United|1213|17
+Thierno Barry|Everton|1186|17
+Bryan Mbeumo|Manchester United|1081|16
+Harvey Barnes|Newcastle United|1247|14
+Alexander Isak|Liverpool|1080|14
+Kiernan Dewsbury-Hall|Everton|1234|14
+Morgan Rogers|Chelsea|1243|14
+Bruno Fernandes|Manchester United|1170|13
+Pedro Neto|Chelsea|1035|13
+Cole Palmer|Chelsea|1234|13
+Julio Enciso|Ipswich Town|1164|13
+Rayan|AFC Bournemouth|1189|13
+Nicolas Jackson|Aston Villa|1018|12
+Diego Gómez|Brighton & Hove Albion|1183|12
+Josh King|Fulham|1073|12
+Charalampos Kostoulas|Brighton & Hove Albion|851|12
+Brandon Thomas-Asante|Coventry City|713|11
+Justin Kluivert|AFC Bournemouth|714|11
+Dominik Szoboszlai|Liverpool|934|11
+Matheus Cunha|Manchester United|877|11
+Evanilson|AFC Bournemouth|1187|11
+Florian Wirtz|Liverpool|1148|11
+Yasin Ayari|Brighton & Hove Albion|1003|11
+Bukayo Saka|Arsenal|599|10
+Kevin Schade|Brentford|955|10
+Jack Rudoni|Coventry City|1070|10
+Oli McBurnie|Hull City|1152|9
+Morgan Gibbs-White|Nottingham Forest|1170|9
+Kai Havertz|Arsenal|982|9
+Jørgen Strand Larsen|Crystal Palace|718|9
+Iliman Ndiaye|Manchester City|1042|9
+Mohamed Belloumi|Hull City|966|9
+Estêvão|Chelsea|277|9
+Dominic Solanke|Tottenham Hotspur|734|8
+Rayan Cherki|Manchester City|599|8
+Yéremy Pino|Crystal Palace|917|8
+João Pedro|Chelsea|522|8
+Rodrigo Muniz|Fulham|430|8
+Johan Manzambi|Aston Villa|747|8
+James Maddison|Tottenham Hotspur|401|7
+Martin Ødegaard|Arsenal|1130|7
+Pascal Groß|Brighton & Hove Albion|1241|7
+Brian Brobbey|Sunderland|623|7
+Antoine Semenyo|Manchester City|647|7
+Georginio Rutter|Brighton & Hove Albion|417|7
+Noni Madueke|Arsenal|747|7
+Keane Lewis-Potter|Brentford|1090|7
+James McAtee|Nottingham Forest|1001|7
+## fc
+Boubacar Kamara|Aston Villa|714|18
+Dominic Calvert-Lewin|Leeds United|686|16
+Adrien Truffert|AFC Bournemouth|714|16
+Matty Cash|Aston Villa|567|15
+Florian Wirtz|Liverpool|625|15
+Nico González|Newcastle United|437|15
+Ethan Ampadu|Leeds United|720|14
+Saša Lukić|Ipswich Town|493|14
+Igor Thiago|Brentford|713|14
+Anton Stach|Leeds United|652|14
+Caleb Yirenkyi|Coventry City|472|13
+Tyler Adams|AFC Bournemouth|551|13
+Rúben Dias|Manchester City|720|13
+Pascal Groß|Brighton & Hove Albion|701|13
+Milos Kerkez|Liverpool|653|13
+Yoane Wissa|Newcastle United|623|13
+Evanilson|AFC Bournemouth|682|13
+Omar Marmoush|Tottenham Hotspur|517|12
+Murillo|Nottingham Forest|720|12
+Mohamed Belloumi|Hull City|600|12
+Maxim De Cuyper|Brighton & Hove Albion|673|12
+Vitaly Janelt|Brentford|630|12
+Jayden Bogle|Leeds United|635|11
+Jan Paul van Hecke|Tottenham Hotspur|720|11
+Olivier Boscagli|Brighton & Hove Albion|633|11
+Daniel Muñoz|Crystal Palace|529|11
+Timothy Castagne|Fulham|590|11
+Luka Vuskovic|Brighton & Hove Albion|708|11
+Liam Delap|Nottingham Forest|529|11
+Oli McBurnie|Hull City|708|11
+Mateus Fernandes|Tottenham Hotspur|360|11
+Justin Kluivert|AFC Bournemouth|389|11
+Mamadou Sangaré|Brentford|496|11
+Myles Lewis-Skelly|Arsenal|405|10
+Dominik Szoboszlai|Liverpool|473|10
+Calvin Bassey|Fulham|720|10
+Abdul Fatawu Issahaku|Ipswich Town|449|10
+Chema Andrés|Brighton & Hove Albion|344|10
+Dan Ballard|Sunderland|450|10
+Cole Palmer|Chelsea|701|10
+Jack Rudoni|Coventry City|561|10
+Keane Lewis-Potter|Brentford|631|10
+Pedro Neto|Chelsea|596|10
+Matt Crooks|Hull City|338|10
+Ao Tanaka|Leeds United|497|10
+Harrison Armstrong|Everton|700|10
+Reinildo Mandava|Sunderland|613|10
+Elliot Anderson|Manchester City|608|9
+Gonzalo García Torres|Fulham|673|9
+Morgan Rogers|Chelsea|703|9
+## fd
+Elliot Anderson|Manchester City|608|26
+John McGinn|Aston Villa|637|22
+Bukayo Saka|Arsenal|599|21
+Brandon Thomas-Asante|Coventry City|463|18
+Boubacar Kamara|Aston Villa|714|18
+Alex Scott|AFC Bournemouth|447|17
+Enzo Le Fée|Sunderland|690|16
+Granit Xhaka|Sunderland|720|16
+Oli McBurnie|Hull City|708|15
+Kiernan Dewsbury-Hall|Everton|716|15
+Evanilson|AFC Bournemouth|682|15
+Harvey Barnes|Newcastle United|707|15
+James Tarkowski|Everton|720|15
+Iliman Ndiaye|Manchester City|601|15
+Youri Tielemans|Manchester United|593|15
+João Pedro|Chelsea|521|14
+James McAtee|Nottingham Forest|684|14
+Calvin Bassey|Fulham|720|13
+Adam Wharton|Crystal Palace|707|13
+Emiliano Buendía|Aston Villa|564|13
+Emersonn|Ipswich Town|531|13
+Enzo Fernández|Manchester City|483|13
+Yoane Wissa|Newcastle United|623|13
+Milos Kerkez|Liverpool|653|13
+Julio Enciso|Ipswich Town|650|13
+Jayden Bogle|Leeds United|635|12
+Cole Palmer|Chelsea|701|12
+Myles Lewis-Skelly|Arsenal|405|12
+Josh King|Fulham|662|12
+Adam Smith|AFC Bournemouth|684|12
+Morgan Rogers|Chelsea|703|12
+Neco Williams|Nottingham Forest|714|12
+Ezri Konsa|Arsenal|551|12
+Lewis Hall|Newcastle United|720|12
+Brian Brobbey|Sunderland|466|11
+Archie Gray|Tottenham Hotspur|580|11
+Anton Stach|Leeds United|652|11
+Matheus Cunha|Manchester United|555|11
+Rayan|AFC Bournemouth|707|11
+Quinten Timber|Crystal Palace|389|11
+Thierno Barry|Everton|685|11
+James Justin|Leeds United|709|10
+Yéremy Pino|Crystal Palace|545|10
+Jérémy Doku|Manchester City|216|10
+Kevin Schade|Brentford|607|10
+Kai Havertz|Arsenal|589|10
+Conor Gallagher|Tottenham Hotspur|269|10
+Mohammed Kudus|Tottenham Hotspur|364|10
+Noah Sadiki|Sunderland|682|10
+Víctor Muñoz|Liverpool|428|10
+## yc
+Matt Crooks|Hull City|624|7
+Matty Cash|Aston Villa|814|6
+Yéremy Pino|Crystal Palace|917|6
+Harry Maguire|Manchester United|1090|5
+Olivier Boscagli|Brighton & Hove Albion|898|5
+Alexis Mac Allister|Liverpool|1011|5
+Calvin Bassey|Fulham|1260|5
+Jayden Bogle|Leeds United|1081|5
+Liam Delap|Nottingham Forest|916|5
+Chema Andrés|Brighton & Hove Albion|814|5
+Adam Smith|AFC Bournemouth|1176|4
+Oli McBurnie|Hull City|1152|4
+Ethan Ampadu|Leeds United|1260|4
+Pascal Groß|Brighton & Hove Albion|1241|4
+Vitaly Janelt|Brentford|1152|4
+Yoane Wissa|Newcastle United|764|4
+Saša Lukić|Ipswich Town|834|4
+Tyler Adams|AFC Bournemouth|1043|4
+Ronald Araujo|Liverpool|935|4
+Pedro Neto|Chelsea|1035|4
+Vitaliy Mykolenko|Everton|1154|4
+Marcus Tavernier|AFC Bournemouth|1129|4
+James Garner|Everton|1135|4
+Maxim De Cuyper|Brighton & Hove Albion|1145|4
+Adrien Truffert|AFC Bournemouth|1254|4
+James McAtee|Nottingham Forest|1001|4
+Julio Enciso|Ipswich Town|1164|4
+Micky van de Ven|Tottenham Hotspur|1006|4
+Bradley Barcola|Liverpool|817|4
+Lucas Gourna-Douath|Hull City|434|4
+António Silva|AFC Bournemouth|1260|4
+João Gomes|Aston Villa|618|4
+Igor Thiago|Brentford|916|4
+Anan Khalaili|Crystal Palace|878|4
+Nobel Mendy|Hull City|883|4
+Murillo|Nottingham Forest|1260|4
+Virgil van Dijk|Liverpool|1260|3
+Ola Aina|Nottingham Forest|445|3
+Dan Burn|Newcastle United|632|3
+Jacob Murphy|Newcastle United|532|3
+Dominic Calvert-Lewin|Leeds United|1213|3
+Fabian Schär|Newcastle United|210|3
+Issa Diop|Ipswich Town|1260|3
+Bruno Fernandes|Manchester United|1170|3
+Kristoffer Ajer|Brentford|1260|3
+John McGinn|Aston Villa|1071|3
+Ryan Christie|AFC Bournemouth|594|3
+Emiliano Buendía|Aston Villa|783|3
+Jefferson Lerma|Crystal Palace|405|3
+Elliot Anderson|Manchester City|1133|3

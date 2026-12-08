@@ -1,0 +1,204 @@
+## sot
+Lassine Sinayoko|Paris|1051|21
+Estéban Lepaul|Rennes|742|21
+Amine Gouiri|Olympique Marseille|1126|18
+Elye Wahi|Nice|944|18
+Florian Thauvin|Lens|1147|17
+Ferran Torres|PSG|798|17
+Josh Maja|Le Havre|849|14
+Ally Samatta|Le Havre|794|14
+Ludovic Ajorque|Brest|1162|14
+Louis Mafouta|Le Mans|1069|14
+Casper Tengstedt|Toulouse|854|13
+Jacen Russell-Rowe|Toulouse|858|13
+Pathé Mboup|Brest|925|13
+Gessime Yassine|Strasbourg|1045|12
+Romain Faivre|Auxerre|841|11
+Cameron Archer|Auxerre|973|11
+Abdallah Sima|Lens|567|11
+Ernest Nuamah|Olympique Lyonnais|809|11
+Ethan Mbappé|LOSC Lille|735|11
+Thomas Jørgensen|Toulouse|1152|11
+Ousmane Dembélé|PSG|402|10
+Ayase Ueda|LOSC Lille|447|10
+Igor Paixão|Olympique Marseille|996|10
+Luca Koleosho|Paris|796|10
+Corentin Tolisso|Olympique Lyonnais|1024|9
+Renaud Ripart|Troyes|666|9
+Jonathan Clauss|Nice|1107|9
+Ilan Kebbal|Paris|955|9
+Matthis Abline|Monaco|760|9
+Désiré Doué|PSG|571|9
+Paris Brunner|Monaco|652|9
+Conrad Harder|Strasbourg|593|9
+Mamadou Koné|Lorient|552|9
+Achraf Hakimi|PSG|749|8
+Danny Namaso|Auxerre|796|8
+Boulaye Dia|Rennes|522|8
+Sebastian Nanasi|Strasbourg|635|8
+Mohamed Amoura|Nice|831|8
+Maghnes Akliouche|PSG|665|8
+Pablo Pagis|Paris|1027|8
+Rémy Labeau Lascary|Auxerre|448|8
+Pierre-Emile Højbjerg|Olympique Marseille|894|7
+Mousa Tamari|Rennes|696|7
+Amine El Ouazzani|Angers SCO|716|7
+Kamory Doumbia|Brest|960|7
+Samuel Amo-Ameyaw|Strasbourg|328|7
+Santiago Hidalgo|Toulouse|415|7
+Prosper Peter|Angers SCO|596|7
+Matthieu Udol|Lens|1008|6
+Amine Harit|Olympique Marseille|1062|6
+## fc
+Pathé Mboup|Brest|629|24
+Ludovic Ajorque|Brest|712|21
+Amir Richardson|Le Havre|691|18
+Simon Ebonog|Le Havre|704|17
+Kévin Danois|Auxerre|716|16
+Cristian Cásseres Jr.|Toulouse|720|16
+Antoine Mille|Troyes|623|16
+Przemyslaw Frankowski|Rennes|550|15
+Karim Dermane|Troyes|534|14
+Vanderson|Monaco|666|14
+Danny Namaso|Auxerre|659|13
+Gessime Yassine|Strasbourg|679|13
+Yassin Belkhdim|Angers SCO|643|12
+Adrien Thomasson|Rennes|512|12
+Clément Akpa|Auxerre|706|12
+Junior Diaz|Troyes|720|12
+Rafik Messali|Toulouse|472|12
+Alexandre Lauray|Le Mans|421|12
+Mark McKenzie|Toulouse|720|12
+Diogo Sousa|Strasbourg|518|11
+Benjamin André|LOSC Lille|374|11
+Samir Chergui|Paris|422|11
+Cameron Archer|Auxerre|524|11
+Lamine Sy|Auxerre|702|11
+Ruben Aguilar|Lens|530|11
+Christ Tapé|Toulouse|714|11
+Ilyas Azizi|Toulouse|342|11
+Himad Abdelli|Olympique Marseille|635|11
+Branco van den Boomen|Angers SCO|720|11
+Jacobo Ortega|Strasbourg|356|10
+Valentin Rongier|Rennes|658|10
+Thomas Jørgensen|Toulouse|702|10
+Nazinho|Monaco|710|10
+Maghnes Akliouche|Paris Saint Germain|487|10
+Djibril Coulibaly|Nice|484|10
+Zachary Athekame|Olympique Lyonnais|720|10
+Denis Zakaria|Monaco|599|10
+Timothy Weah|Olympique Marseille|617|10
+Niels Nkounkou|Nice|493|10
+Lucas Bretelle|Le Mans|494|10
+Lassine Sinayoko|Paris|702|10
+Nabil Bentaleb|LOSC Lille|613|10
+Lamine Camara|Monaco|720|10
+Luca Koleosho|Paris|514|9
+Ilan Kebbal|Paris|625|9
+Pierre-Emile Højbjerg|Olympique Marseille|534|9
+Pablo Pagis|Paris|591|9
+Adama Camara|Paris|672|9
+Jordan Lefort|Angers SCO|599|9
+Kamory Doumbia|Brest|648|9
+## fd
+Lamine Camara|Monaco|1170|43
+Jean-Victor Makengo|Lorient|1110|38
+Gessime Yassine|Strasbourg|1045|38
+Simon Ebonog|Le Havre|956|28
+Ilan Kebbal|Paris|955|27
+Romain Faivre|Auxerre|841|25
+Cristian Cásseres Jr.|Toulouse|1170|24
+Rayan Fofana|Lens|507|24
+Djibril Ouziad|Le Havre|873|23
+Florian Thauvin|Lens|1147|22
+Corentin Tolisso|Olympique Lyonnais|1024|22
+Pablo Pagis|Paris|1027|22
+Lucas Buadés|Le Mans|763|21
+Dembo Sylla|Lorient|1143|21
+Kamory Doumbia|Brest|960|21
+Mouhamed Diop|Troyes|1077|21
+Anis Ouzenadji|Troyes|696|21
+Amine Harit|Olympique Marseille|1062|20
+Hákon Arnar Haraldsson|LOSC Lille|996|20
+Bradley Locko|Brest|1159|20
+Amir Richardson|Le Havre|966|20
+Amine Sbaï|Angers SCO|1039|19
+Ludovic Ajorque|Brest|1162|18
+Amine El Ouazzani|Angers SCO|716|18
+Tochukwu Nnadi|Olympique Marseille|658|18
+Adrien Thomasson|Rennes|741|17
+Jim Allevinah|Angers SCO|707|17
+Elye Wahi|Nice|944|17
+Kévin Danois|Auxerre|872|17
+Renaud Ripart|Troyes|666|16
+Romain Perraud|LOSC Lille|864|16
+Lassine Sinayoko|Paris|1051|16
+Igor Paixão|Olympique Marseille|996|16
+Clément Akpa|Auxerre|853|16
+Ernest Nuamah|Olympique Lyonnais|809|16
+Pathé Mboup|Brest|925|16
+Zachary Athekame|Olympique Lyonnais|1154|16
+Arthur Avom|Lorient|956|16
+Mahamadou Nagida|Rennes|861|16
+Benjamin André|LOSC Lille|793|15
+Pierre Lees-Melou|Paris|1141|15
+Louis Mafouta|Le Mans|1069|15
+Yassine Titraoui|Lens|699|15
+Ethan Mbappé|LOSC Lille|735|15
+Prosper Peter|Angers SCO|596|15
+Ferran Torres|PSG|798|14
+Hicham Boudaoui|Nice|682|14
+Jérémy Le Douaron|Troyes|485|14
+Matthis Abline|Monaco|760|14
+Nazinho|Monaco|989|14
+## yc
+Kamory Doumbia|Brest|648|4
+Alexandre Lauray|Le Mans|421|4
+Junior Diaz|Troyes|720|4
+Cristian Cásseres Jr.|Toulouse|720|3
+Noa Boissé|Le Mans|456|3
+Nazinho|Monaco|710|3
+Ludovic Ajorque|Brest|712|3
+Bradley Locko|Brest|718|3
+Gessime Yassine|Strasbourg|679|3
+Pape Demba Diop|Strasbourg|569|3
+Romain Perraud|LOSC Lille|607|3
+Aleksandr Golovin|Monaco|708|3
+Florian Thauvin|Lens|697|3
+Elye Wahi|Nice|530|3
+Adrien Thomasson|Rennes|512|3
+Arsène Kouassi|Lorient|720|2
+Hákon Arnar Haraldsson|LOSC Lille|574|2
+Maxime Lopez|Paris|653|2
+Fodé Doucouré|Le Havre|95|2
+Antoine Mille|Troyes|623|2
+Hamari Traoré|Paris|410|2
+Estéban Lepaul|Rennes|543|2
+Branco van den Boomen|Angers SCO|720|2
+Denis Zakaria|Monaco|599|2
+Michal Skoras|Lens|369|2
+Youssouf Ndayishimiye|Nice|688|2
+Vitinha|Paris Saint Germain|586|2
+Kévin Danois|Auxerre|716|2
+Niels Nkounkou|Nice|493|2
+Otávio|Paris|298|2
+Angel Gomes|Olympique Marseille|476|2
+Yassin Belkhdim|Angers SCO|643|2
+Nathaniel Adjei|Lorient|705|2
+Mouhamed Lamine Ndiaye|Le Havre|165|2
+Ayumu Seko|Le Havre|601|2
+Noah Nartey|Olympique Lyonnais|217|2
+Samir Chergui|Paris|422|2
+Vanderson|Monaco|666|2
+Niko Sigur|Toulouse|333|2
+Samson Baidoo|Lens|157|2
+Mohamed Abdelmonem|Nice|602|2
+Lassine Sinayoko|Paris|702|2
+Niklas Schmidt|Toulouse|224|2
+Djibril Sidibé|Le Mans|278|2
+Clément Akpa|Auxerre|706|2
+Maurits Kjærgaard|LOSC Lille|168|2
+Lamine Camara|Monaco|720|2
+Przemyslaw Frankowski|Rennes|550|2
+Anthony Rouault|Rennes|450|2
+Mohamed Amoura|Nice|444|2

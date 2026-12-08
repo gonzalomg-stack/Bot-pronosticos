@@ -1,0 +1,204 @@
+## sot
+Anastasios Douvikas|Como|588|13
+Akor Adams|Venezia|676|12
+Marcus Thuram|Inter|459|11
+Nico Paz|Como|570|11
+Donyell Malen|Roma|482|11
+Matías Soulé|Roma|503|10
+Gonçalo Ramos|AC Milan|714|10
+Antonio Raimondo|Frosinone|662|10
+David Romero|Parma|363|10
+Nikola Krstović|Atalanta|447|10
+Franco Mastantuono|Fiorentina|612|9
+Federico Bernardeschi|Bologna|551|9
+Domenico Berardi|Sassuolo|467|9
+Mattia Zaccagni|Lazio|700|9
+John Yeboah|Venezia|624|8
+Hassane Kamara|Udinese|622|8
+Gustavo Varela|Monza|599|8
+Pio Esposito|Inter|475|8
+Edon Zhegrova|Juventus|139|7
+Nicolò Barella|Inter|625|7
+Éderson|Atalanta|687|7
+Farès Ghedjemis|Frosinone|436|7
+Dany Mota|Monza|289|7
+Giorgi Kvernadze|Frosinone|666|6
+Ange-Yoan Bonny|Inter|155|6
+Rasmus Højlund|Napoli|550|6
+Kristian Thorstvedt|Sassuolo|308|6
+El Bilal Touré|Parma|616|6
+Armand Laurienté|Sassuolo|651|6
+Jay Robinson|Monza|400|6
+Giacomo Calò|Frosinone|689|6
+Scott McTominay|Napoli|355|6
+Rolando Mandragora|Fiorentina|502|6
+Lautaro Martínez|Inter|353|6
+Francisco Conceição|Juventus|433|6
+Paulo Dybala|Roma|496|6
+Ché Adams|Torino|410|5
+Idrissa Gueye|Udinese|176|5
+Douglas Luiz|Juventus|659|5
+Konan N'Dri|Lecce|392|5
+Paul Mendy|Cagliari|610|5
+Daniel Maldini|Cagliari|572|5
+Matteo Politano|Napoli|440|5
+Martin Baturina|Como|329|5
+Moise Kean|Fiorentina|159|5
+Federico Dimarco|Inter|471|5
+Vasilije Adžić|Sassuolo|368|5
+Christian Pulisic|AC Milan|356|5
+Jurgen Ekkelenkamp|Udinese|705|5
+Alessandro Romano|Cagliari|691|5
+## fc
+Ilario Monterisi|Frosinone|829|30
+Paul Mendy|Cagliari|969|28
+Lewis Ferguson|Bologna|1260|27
+Gonçalo Ramos|AC Milan|1211|26
+Kike Pérez|Venezia|1089|24
+Patrizio Masini|Frosinone|928|24
+Giorgio Cittadini|Frosinone|702|22
+Bryan Cristante|Roma|1054|20
+Douglas Luiz|Juventus|961|20
+Éderson|Atalanta|1031|20
+Alessandro Romano|Cagliari|1194|20
+Jens Odgaard|Bologna|768|18
+Marcus Thuram|Inter|972|18
+Randal Kolo Muani|Juventus|1025|18
+Rafa Marín|Napoli|949|18
+Koni De Winter|AC Milan|1240|18
+Antoine Hainaut|Venezia|1210|18
+Nicolò Barella|Inter|1039|17
+Akor Adams|Venezia|1186|17
+Radu Drăgușin|Fiorentina|1260|17
+Jamil Siebert|Lecce|980|17
+Oliver Provstgaard|Lazio|991|17
+Cher Ndour|Fiorentina|1196|17
+Antonio Raimondo|Frosinone|783|17
+Lorenzo Lucchesi|Monza|888|17
+Nikola Krstović|Atalanta|978|16
+Tommaso Pobega|Bologna|1003|16
+Danilo Veiga|Lecce|1170|16
+Oumar Ngom|Lecce|939|16
+Lennon Miller|Udinese|399|16
+Alieu Njie|Torino|843|16
+Eddy Kouadio|Monza|1005|16
+Rolando Mandragora|Torino|762|15
+Giacomo Calò|Frosinone|1190|15
+Romano Schmid|Frosinone|1079|15
+Bremer|Juventus|1260|15
+Leonardo Balerdi|Roma|652|15
+Mikael Egill Ellertsson|Genoa|1185|15
+Roberto Piccoli|Bologna|536|15
+Mateo Pellegrino|Fiorentina|1061|15
+Romano Floriani Mussolini|Lazio|1140|15
+Juan Rodríguez|Cagliari|1066|15
+Youssef Maleh|Lecce|914|14
+Arthur Theate|Bologna|898|14
+Kieron Bowie|Sassuolo|677|14
+El Bilal Touré|Parma|1010|14
+Konan N'Dri|Lecce|746|14
+Nicolò Cambiaghi|Bologna|1008|14
+Giovanni Fabbian|Parma|528|14
+Mandela Keita|Parma|1245|14
+## fd
+Nicolò Cambiaghi|Bologna|603|28
+Mandela Keita|Parma|705|24
+Franco Mastantuono|Fiorentina|612|18
+Kike Pérez|Venezia|690|17
+Jonathan Rowe|Bologna|401|16
+Anastasios Douvikas|Como|588|15
+Junior Messias|Genoa|411|15
+Mattia Zaccagni|Lazio|700|14
+Douglas Luiz|Juventus|659|14
+Lassana Coulibaly|Lecce|581|14
+Giacomo Calò|Frosinone|689|14
+Milutin Osmajic|Genoa|567|13
+Alessio Cacciamani|Torino|612|13
+Roberto Piccoli|Bologna|450|13
+Davide Frattesi|Lazio|626|12
+Stanislav Lobotka|Napoli|611|12
+Daniel Maldini|Cagliari|572|12
+Gonçalo Ramos|AC Milan|715|12
+Randal Kolo Muani|Juventus|697|12
+Federico Bernardeschi|Bologna|551|12
+Pio Esposito|Inter|475|12
+Giovanni Simeone|Torino|587|12
+Adrián Bernabé|Parma|324|11
+Gustav Isaksen|Lazio|405|11
+Ebenezer Akinsanmiro|Monza|527|11
+Rolando Mandragora|Fiorentina|502|11
+Mateo Pellegrino|Fiorentina|550|11
+Danilo Veiga|Lecce|720|11
+Anthony Oyono|Frosinone|642|11
+Éderson|Atalanta|687|11
+Alieu Njie|Torino|476|11
+Kieron Bowie|Sassuolo|447|10
+Kristian Thorstvedt|Sassuolo|308|10
+Marcus Thuram|Inter|459|10
+Jens Odgaard|Bologna|335|10
+Kenneth Taylor|Lazio|651|10
+Michael Folorunsho|Monza|388|10
+Nico González|Juventus|355|10
+Armand Laurienté|Sassuolo|651|10
+Darryl Bakola|Sassuolo|567|10
+Giorgi Kvernadze|Frosinone|666|10
+John Yeboah|Venezia|624|10
+Nicolò Fagioli|Fiorentina|631|9
+Ridgeciano Haps|Venezia|399|9
+Mario Gila|AC Milan|605|9
+Nikola Krstović|Atalanta|447|9
+Rasmus Højlund|Napoli|550|9
+Nuno Tavares|Lazio|594|9
+Lewis Ferguson|Bologna|720|9
+El Bilal Touré|Parma|616|9
+## yc
+Gabriele Bracaglia|Frosinone|632|4
+Alessandro Deiola|Cagliari|586|4
+Leo Østigård|Genoa|696|4
+Mariano Troilo|Parma|714|3
+Matías Moreno|Venezia|419|3
+Kike Pérez|Venezia|690|3
+Danilo Veiga|Lecce|720|3
+Mattia Zaccagni|Lazio|700|3
+Joël Schingtienne|Venezia|475|3
+Jesper Karlström|Udinese|713|3
+Antonio Raimondo|Frosinone|662|3
+Oliver Provstgaard|Lazio|646|3
+Strahinja Pavlović|AC Milan|720|3
+Oussama El Azzouzi|Bologna|107|2
+Nicolò Bertola|Udinese|82|2
+Matías Soulé|Roma|503|2
+Romano Schmid|Frosinone|628|2
+Samuele Birindelli|Monza|714|2
+Yan Couto|Como|572|2
+Giorgi Kvernadze|Frosinone|666|2
+Jakub Piotrowski|Udinese|236|2
+Sebastian Otoa|Genoa|220|2
+Luca Lipani|Sassuolo|203|2
+Ardian Ismajli|Torino|477|2
+Niccolò Pisilli|Roma|301|2
+Eddy Kouadio|Monza|639|2
+Rafa Marín|Napoli|621|2
+Mikael Egill Ellertsson|Genoa|702|2
+Gaspar|Lecce|516|2
+Simon Sohm|Venezia|497|2
+Johan Vásquez|Genoa|611|2
+Assane Diao|Como|426|2
+Manu Koné|Roma|411|2
+Lautaro Martínez|Inter|353|2
+Jhon Lucumí|Juventus|571|2
+Éderson|Atalanta|687|2
+Enrico Delprato|Parma|720|2
+Mario Hermoso|Roma|564|2
+Manuel Akanji|Inter|593|2
+Martin Baturina|Como|329|2
+Franco Mastantuono|Fiorentina|612|2
+Koni De Winter|AC Milan|700|2
+Marten de Roon|Atalanta|302|2
+Gabriele Calvani|Frosinone|614|2
+Luca Ranieri|Fiorentina|310|2
+Pervis Estupiñán|AC Milan|342|2
+Lorenzo Lucchesi|Monza|517|2
+Torbjørn Heggem|Bologna|505|2
+Zé Pedro|Cagliari|607|2
+Federico Bernardeschi|Bologna|551|2

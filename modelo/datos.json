@@ -1885,5 +1885,5545 @@
     ]
    }
   }
+ },
+ "players": {
+  "laliga": {
+   "RMA": [
+    [
+     "Kylian Mbappé",
+     0.99,
+     2.55,
+     null,
+     1.64,
+     null
+    ],
+    [
+     "Arda Güler",
+     0.66,
+     1.25,
+     null,
+     2.22,
+     null
+    ],
+    [
+     "Jude Bellingham",
+     0.87,
+     0.94,
+     null,
+     3.03,
+     null
+    ],
+    [
+     "Vinicius Junior",
+     0.65,
+     1.15,
+     null,
+     3.08,
+     null
+    ],
+    [
+     "Yan Diomande",
+     0.61,
+     null,
+     null,
+     2.01,
+     null
+    ],
+    [
+     "Ibrahima Konaté",
+     0.87,
+     null,
+     null,
+     null,
+     0.39
+    ]
+   ],
+   "BAR": [
+    [
+     "Lamine Yamal",
+     0.92,
+     1.63,
+     1.33,
+     1.82,
+     0.31
+    ],
+    [
+     "Raphinha",
+     0.73,
+     2.03,
+     null,
+     null,
+     null
+    ],
+    [
+     "Anthony Gordon",
+     0.65,
+     1.58,
+     null,
+     null,
+     null
+    ],
+    [
+     "Fermín López",
+     0.69,
+     1.32,
+     2.11,
+     null,
+     0.39
+    ],
+    [
+     "Karim Adeyemi",
+     0.36,
+     1.65,
+     null,
+     null,
+     null
+    ]
+   ],
+   "OSA": [
+    [
+     "Ante Budimir",
+     0.87,
+     1.64,
+     1.63,
+     2.2,
+     null
+    ],
+    [
+     "Raúl García",
+     0.52,
+     1.22,
+     null,
+     null,
+     null
+    ],
+    [
+     "Alejandro Catena",
+     0.87,
+     null,
+     1.45,
+     null,
+     null
+    ],
+    [
+     "Jon Moncayola",
+     0.85,
+     null,
+     1.47,
+     null,
+     0.39
+    ],
+    [
+     "Kike Barja",
+     0.25,
+     null,
+     null,
+     null,
+     0.77
+    ]
+   ],
+   "BET": [
+    [
+     "Antony",
+     0.67,
+     1.86,
+     null,
+     null,
+     null
+    ],
+    [
+     "Isco",
+     0.52,
+     1.46,
+     null,
+     2.35,
+     null
+    ],
+    [
+     "Cucho Hernández",
+     0.65,
+     1.15,
+     null,
+     null,
+     null
+    ],
+    [
+     "Pablo García",
+     0.36,
+     1.5,
+     null,
+     null,
+     null
+    ],
+    [
+     "Marc Roca",
+     0.77,
+     null,
+     2.0,
+     null,
+     null
+    ]
+   ],
+   "RAC": [
+    [
+     "Yassir Zabiri",
+     0.79,
+     1.65,
+     null,
+     null,
+     0.35
+    ],
+    [
+     "Sergio Canales",
+     0.81,
+     1.07,
+     null,
+     2.09,
+     null
+    ],
+    [
+     "Andrés Martín",
+     0.42,
+     1.38,
+     null,
+     null,
+     null
+    ],
+    [
+     "Iñigo Vicente",
+     0.92,
+     null,
+     null,
+     2.27,
+     0.31
+    ],
+    [
+     "Jorge Salinas",
+     0.9,
+     null,
+     null,
+     1.78,
+     0.39
+    ],
+    [
+     "Pablo Ramón",
+     0.74,
+     null,
+     null,
+     null,
+     0.37
+    ]
+   ],
+   "RVC": [
+    [
+     "Sergio Camello",
+     0.67,
+     1.64,
+     null,
+     2.39,
+     0.47
+    ],
+    [
+     "Jorge de Frutos",
+     0.7,
+     null,
+     1.73,
+     null,
+     null
+    ],
+    [
+     "Florian Lejeune",
+     0.93,
+     null,
+     1.31,
+     null,
+     null
+    ],
+    [
+     "Pathé Ciss",
+     0.87,
+     null,
+     1.39,
+     null,
+     0.39
+    ],
+    [
+     "Unai López",
+     0.85,
+     null,
+     null,
+     null,
+     0.33
+    ]
+   ],
+   "VIL": [
+    [
+     "Georges Mikautadze",
+     0.55,
+     1.89,
+     null,
+     null,
+     null
+    ],
+    [
+     "Alberto Moleiro",
+     0.68,
+     1.22,
+     null,
+     null,
+     null
+    ],
+    [
+     "Ayoze Pérez",
+     0.66,
+     1.25,
+     null,
+     2.12,
+     null
+    ],
+    [
+     "Pape Gueye",
+     0.8,
+     0.91,
+     1.48,
+     2.12,
+     null
+    ],
+    [
+     "Nicolas Pépé",
+     0.47,
+     1.42,
+     null,
+     null,
+     null
+    ],
+    [
+     "Santi Comesaña",
+     0.57,
+     null,
+     2.43,
+     null,
+     0.45
+    ],
+    [
+     "Tajon Buchanan",
+     0.52,
+     null,
+     null,
+     2.85,
+     null
+    ],
+    [
+     "Renato Veiga",
+     0.84,
+     null,
+     null,
+     null,
+     0.4
+    ]
+   ],
+   "LEV": [
+    [
+     "Iván Romero",
+     0.77,
+     1.4,
+     null,
+     2.08,
+     null
+    ],
+    [
+     "Roger Brugué",
+     0.82,
+     1.06,
+     null,
+     null,
+     null
+    ],
+    [
+     "Adrián Dela",
+     0.78,
+     0.92,
+     null,
+     null,
+     0.36
+    ],
+    [
+     "Dani Requena",
+     0.6,
+     null,
+     2.59,
+     null,
+     0.43
+    ],
+    [
+     "Jon Ander Olasagasti",
+     0.92,
+     null,
+     1.44,
+     null,
+     null
+    ]
+   ],
+   "ALA": [
+    [
+     "Lucas Boyé",
+     0.81,
+     1.26,
+     2.57,
+     1.92,
+     null
+    ],
+    [
+     "Mariano Díaz",
+     0.49,
+     1.64,
+     null,
+     null,
+     null
+    ],
+    [
+     "Pablo Ibáñez",
+     0.95,
+     null,
+     1.62,
+     2.19,
+     null
+    ],
+    [
+     "Antonio Blanco",
+     0.82,
+     null,
+     1.65,
+     null,
+     null
+    ],
+    [
+     "Abde Rebbach",
+     0.8,
+     null,
+     1.68,
+     null,
+     0.35
+    ],
+    [
+     "Nahuel Tenaglia",
+     0.95,
+     null,
+     null,
+     1.7,
+     null
+    ],
+    [
+     "Toni Martínez",
+     0.55,
+     null,
+     null,
+     2.25,
+     null
+    ]
+   ],
+   "ELC": [
+    [
+     "Fer Niño",
+     0.7,
+     1.4,
+     null,
+     1.93,
+     null
+    ],
+    [
+     "Lucas Cepeda",
+     0.43,
+     1.65,
+     null,
+     null,
+     null
+    ],
+    [
+     "Gonzalo Villar",
+     0.87,
+     null,
+     1.99,
+     2.51,
+     0.34
+    ],
+    [
+     "Tete Morente",
+     0.41,
+     null,
+     2.44,
+     null,
+     null
+    ],
+    [
+     "Germán Valera",
+     0.94,
+     null,
+     null,
+     2.13,
+     null
+    ],
+    [
+     "Federico Redondo",
+     0.68,
+     null,
+     null,
+     null,
+     0.39
+    ]
+   ],
+   "DEP": [
+    [
+     "Pierre-Emerick Aubameyang",
+     0.62,
+     1.51,
+     null,
+     null,
+     null
+    ],
+    [
+     "Jonathan Asp Jensen",
+     0.29,
+     1.7,
+     null,
+     null,
+     null
+    ],
+    [
+     "Lorenzo Amatucci",
+     0.76,
+     null,
+     1.75,
+     null,
+     0.36
+    ],
+    [
+     "Luismi Cruz",
+     0.61,
+     null,
+     2.02,
+     2.0,
+     null
+    ],
+    [
+     "Giacomo Quagliata",
+     0.91,
+     null,
+     1.36,
+     1.84,
+     0.32
+    ],
+    [
+     "Bil Nsongo",
+     0.76,
+     null,
+     1.54,
+     null,
+     null
+    ],
+    [
+     "Mario Soriano",
+     0.86,
+     null,
+     null,
+     1.57,
+     null
+    ]
+   ],
+   "ATM": [
+    [
+     "Álex Baena",
+     0.78,
+     1.42,
+     1.86,
+     null,
+     0.35
+    ],
+    [
+     "Alejandro Grimaldo",
+     0.84,
+     0.96,
+     null,
+     null,
+     null
+    ],
+    [
+     "Kang-in Lee",
+     0.73,
+     1.1,
+     1.74,
+     1.72,
+     null
+    ],
+    [
+     "Jonathan David",
+     0.33,
+     2.06,
+     null,
+     null,
+     null
+    ],
+    [
+     "Julián Alvarez",
+     0.29,
+     1.69,
+     null,
+     null,
+     null
+    ],
+    [
+     "Giuliano Simeone",
+     0.9,
+     null,
+     1.35,
+     1.82,
+     null
+    ],
+    [
+     "Marc Pubill",
+     0.7,
+     null,
+     null,
+     null,
+     0.46
+    ],
+    [
+     "José María Giménez",
+     0.77,
+     null,
+     null,
+     null,
+     0.36
+    ]
+   ],
+   "RSO": [
+    [
+     "Mikel Oyarzabal",
+     0.77,
+     1.21,
+     null,
+     1.8,
+     null
+    ],
+    [
+     "Luka Sucic",
+     0.78,
+     1.01,
+     null,
+     null,
+     null
+    ],
+    [
+     "Orri Óskarsson",
+     0.53,
+     1.2,
+     null,
+     null,
+     null
+    ],
+    [
+     "Gonçalo Guedes",
+     0.49,
+     1.27,
+     null,
+     null,
+     null
+    ],
+    [
+     "Jon Aramburu",
+     0.69,
+     null,
+     2.89,
+     1.94,
+     0.47
+    ],
+    [
+     "Jon Martín",
+     0.85,
+     null,
+     1.47,
+     null,
+     null
+    ],
+    [
+     "Yangel Herrera",
+     0.57,
+     null,
+     null,
+     2.1,
+     0.6
+    ],
+    [
+     "Igor Zubeldia",
+     0.55,
+     null,
+     null,
+     null,
+     0.55
+    ]
+   ],
+   "ESP": [
+    [
+     "Roberto Fernández",
+     0.97,
+     1.03,
+     1.89,
+     1.52,
+     null
+    ],
+    [
+     "Javi Hernández",
+     0.85,
+     null,
+     2.31,
+     1.67,
+     null
+    ],
+    [
+     "Omar El Hilali",
+     0.92,
+     null,
+     1.74,
+     null,
+     null
+    ],
+    [
+     "Bryan Zaragoza",
+     0.41,
+     null,
+     null,
+     2.72,
+     null
+    ],
+    [
+     "Clemens Riedel",
+     0.54,
+     null,
+     null,
+     null,
+     0.56
+    ],
+    [
+     "Roger Hinojo",
+     0.63,
+     null,
+     null,
+     null,
+     0.5
+    ],
+    [
+     "Edu Expósito",
+     0.8,
+     null,
+     null,
+     null,
+     0.35
+    ]
+   ],
+   "ATH": [
+    [
+     "Iñaki Williams",
+     0.65,
+     1.15,
+     null,
+     null,
+     null
+    ],
+    [
+     "Robert Navarro",
+     0.54,
+     1.3,
+     null,
+     null,
+     null
+    ],
+    [
+     "Beñat Gerenabarrena",
+     0.58,
+     null,
+     2.15,
+     null,
+     0.53
+    ],
+    [
+     "Álex Berenguer",
+     0.72,
+     null,
+     1.67,
+     null,
+     null
+    ],
+    [
+     "Hugo Rincón",
+     0.41,
+     null,
+     null,
+     2.44,
+     null
+    ],
+    [
+     "Iñigo Ruiz de Galarreta Etxeberria",
+     0.41,
+     null,
+     null,
+     null,
+     0.68
+    ],
+    [
+     "Yuri Berchiche",
+     0.74,
+     null,
+     null,
+     null,
+     0.37
+    ]
+   ],
+   "MCF": [
+    [
+     "Chupe",
+     0.84,
+     0.96,
+     null,
+     null,
+     null
+    ],
+    [
+     "David Larrubia",
+     0.9,
+     null,
+     1.35,
+     null,
+     0.31
+    ],
+    [
+     "Rafita Garrido",
+     0.92,
+     null,
+     null,
+     1.9,
+     null
+    ],
+    [
+     "Joaquín Muñoz",
+     0.53,
+     null,
+     null,
+     2.33,
+     null
+    ],
+    [
+     "Carlos Puga",
+     0.59,
+     null,
+     null,
+     null,
+     0.44
+    ]
+   ],
+   "RCC": [
+    [
+     "Hugo González",
+     0.33,
+     1.75,
+     null,
+     null,
+     null
+    ],
+    [
+     "Yoel Lago",
+     0.95,
+     null,
+     1.6,
+     1.46,
+     0.43
+    ],
+    [
+     "Williot Swedberg",
+     0.45,
+     null,
+     null,
+     2.69,
+     null
+    ],
+    [
+     "Ferran Jutglà",
+     0.65,
+     null,
+     null,
+     1.93,
+     null
+    ],
+    [
+     "Aleix Febas",
+     0.42,
+     null,
+     null,
+     2.55,
+     null
+    ],
+    [
+     "Marcos Alonso",
+     0.68,
+     null,
+     null,
+     null,
+     0.39
+    ],
+    [
+     "Javi Rueda",
+     0.65,
+     null,
+     null,
+     null,
+     0.4
+    ]
+   ],
+   "GET": [
+    [
+     "Ramón Terrats",
+     0.81,
+     0.99,
+     null,
+     2.64,
+     0.41
+    ],
+    [
+     "Martín Satriano",
+     0.85,
+     0.88,
+     1.6,
+     2.31,
+     null
+    ],
+    [
+     "Nemanja Gudelj",
+     0.74,
+     null,
+     2.21,
+     null,
+     0.44
+    ],
+    [
+     "Orel Mangala",
+     0.71,
+     null,
+     1.93,
+     null,
+     null
+    ],
+    [
+     "Mario Martín",
+     0.62,
+     null,
+     2.24,
+     1.89,
+     0.44
+    ],
+    [
+     "Sebastián Boselli",
+     0.38,
+     null,
+     2.55,
+     null,
+     null
+    ],
+    [
+     "Johan Mojica",
+     0.8,
+     null,
+     null,
+     1.93,
+     0.41
+    ],
+    [
+     "Enes Ünal",
+     0.78,
+     null,
+     null,
+     null,
+     0.35
+    ]
+   ],
+   "VCF": [
+    [
+     "Arnaut Danjuma",
+     0.83,
+     0.88,
+     null,
+     null,
+     null
+    ],
+    [
+     "Pablo Maffeo",
+     0.65,
+     null,
+     1.89,
+     null,
+     0.4
+    ],
+    [
+     "Guido Rodríguez",
+     0.66,
+     null,
+     1.89,
+     1.93,
+     0.48
+    ],
+    [
+     "César Tárrega",
+     0.71,
+     null,
+     1.77,
+     null,
+     null
+    ],
+    [
+     "Umar Sadiq",
+     0.37,
+     null,
+     2.58,
+     null,
+     null
+    ],
+    [
+     "Javi Guerra",
+     0.92,
+     null,
+     1.32,
+     null,
+     null
+    ],
+    [
+     "Filip Ugrinic",
+     0.65,
+     null,
+     null,
+     1.92,
+     null
+    ],
+    [
+     "Pepelu",
+     0.95,
+     null,
+     null,
+     null,
+     0.3
+    ]
+   ],
+   "SEV": [
+    [
+     "Lucien Agoumé",
+     0.97,
+     null,
+     1.89,
+     null,
+     0.29
+    ],
+    [
+     "Gabriel Suazo",
+     1.0,
+     null,
+     1.63,
+     null,
+     null
+    ],
+    [
+     "Juan Iglesias",
+     0.98,
+     null,
+     1.42,
+     1.63,
+     0.29
+    ],
+    [
+     "Kike Salas",
+     0.87,
+     null,
+     1.45,
+     null,
+     null
+    ],
+    [
+     "Robbie Ure",
+     0.58,
+     null,
+     2.25,
+     2.42,
+     null
+    ],
+    [
+     "Miguel Ángel Sierra Ortega",
+     0.63,
+     null,
+     null,
+     2.18,
+     null
+    ],
+    [
+     "Isaac Romero",
+     0.36,
+     null,
+     null,
+     null,
+     0.74
+    ],
+    [
+     "Andrés Castrín",
+     0.83,
+     null,
+     null,
+     null,
+     0.33
+    ]
+   ]
+  },
+  "premier": {
+   "MCI": [
+    [
+     "Erling Haaland",
+     0.99,
+     1.54,
+     null,
+     null,
+     null
+    ],
+    [
+     "Iliman Ndiaye",
+     0.83,
+     0.83,
+     null,
+     2.14,
+     null
+    ],
+    [
+     "Rayan Cherki",
+     0.48,
+     1.14,
+     null,
+     null,
+     null
+    ],
+    [
+     "Antoine Semenyo",
+     0.51,
+     0.98,
+     null,
+     null,
+     null
+    ],
+    [
+     "Rúben Dias",
+     1.0,
+     null,
+     1.67,
+     null,
+     null
+    ],
+    [
+     "Elliot Anderson",
+     0.9,
+     null,
+     1.48,
+     3.25,
+     0.26
+    ],
+    [
+     "Enzo Fernández",
+     0.67,
+     null,
+     null,
+     2.24,
+     null
+    ],
+    [
+     "Jérémy Doku",
+     0.3,
+     null,
+     null,
+     2.91,
+     null
+    ]
+   ],
+   "BOU": [
+    [
+     "Marcus Tavernier",
+     0.9,
+     1.42,
+     null,
+     null,
+     0.33
+    ],
+    [
+     "Rayan",
+     0.98,
+     0.99,
+     null,
+     1.54,
+     null
+    ],
+    [
+     "Evanilson",
+     0.95,
+     0.87,
+     1.74,
+     1.96,
+     null
+    ],
+    [
+     "Justin Kluivert",
+     0.57,
+     1.28,
+     2.24,
+     null,
+     null
+    ],
+    [
+     "Adrien Truffert",
+     1.0,
+     null,
+     1.96,
+     null,
+     0.3
+    ],
+    [
+     "Tyler Adams",
+     0.83,
+     null,
+     2.02,
+     null,
+     0.35
+    ],
+    [
+     "Alex Scott",
+     0.62,
+     null,
+     null,
+     2.85,
+     null
+    ],
+    [
+     "Adam Smith",
+     0.95,
+     null,
+     null,
+     1.67,
+     0.32
+    ],
+    [
+     "António Silva",
+     1.0,
+     null,
+     null,
+     null,
+     0.3
+    ],
+    [
+     "Ryan Christie",
+     0.47,
+     null,
+     null,
+     null,
+     0.42
+    ]
+   ],
+   "LEE": [
+    [
+     "Dominic Calvert-Lewin",
+     0.96,
+     1.22,
+     2.01,
+     null,
+     0.25
+    ],
+    [
+     "Ethan Ampadu",
+     1.0,
+     null,
+     1.76,
+     null,
+     0.3
+    ],
+    [
+     "Anton Stach",
+     0.91,
+     null,
+     1.89,
+     1.63,
+     null
+    ],
+    [
+     "Jayden Bogle",
+     0.88,
+     null,
+     1.63,
+     1.76,
+     0.4
+    ],
+    [
+     "Ao Tanaka",
+     0.69,
+     null,
+     1.81,
+     null,
+     null
+    ],
+    [
+     "James Justin",
+     0.98,
+     null,
+     null,
+     1.45,
+     null
+    ]
+   ],
+   "EVE": [
+    [
+     "Thierno Barry",
+     0.95,
+     1.24,
+     null,
+     1.58,
+     null
+    ],
+    [
+     "Kiernan Dewsbury-Hall",
+     0.99,
+     1.02,
+     null,
+     1.89,
+     null
+    ],
+    [
+     "Harrison Armstrong",
+     0.97,
+     null,
+     1.43,
+     null,
+     null
+    ],
+    [
+     "James Tarkowski",
+     1.0,
+     null,
+     null,
+     1.88,
+     null
+    ],
+    [
+     "Vitaliy Mykolenko",
+     0.92,
+     null,
+     null,
+     null,
+     0.32
+    ],
+    [
+     "James Garner",
+     0.9,
+     null,
+     null,
+     null,
+     0.33
+    ]
+   ],
+   "MUN": [
+    [
+     "Bryan Mbeumo",
+     0.86,
+     1.27,
+     null,
+     null,
+     null
+    ],
+    [
+     "Bruno Fernandes",
+     0.93,
+     1.0,
+     null,
+     null,
+     0.25
+    ],
+    [
+     "Matheus Cunha",
+     0.77,
+     1.1,
+     null,
+     1.82,
+     null
+    ],
+    [
+     "Youri Tielemans",
+     0.82,
+     null,
+     null,
+     2.16,
+     null
+    ],
+    [
+     "Harry Maguire",
+     0.87,
+     null,
+     null,
+     null,
+     0.4
+    ]
+   ],
+   "NEW": [
+    [
+     "Harvey Barnes",
+     0.99,
+     1.01,
+     null,
+     1.91,
+     null
+    ],
+    [
+     "Nico González",
+     0.61,
+     null,
+     2.6,
+     null,
+     null
+    ],
+    [
+     "Yoane Wissa",
+     0.87,
+     null,
+     1.85,
+     1.89,
+     0.44
+    ],
+    [
+     "Lewis Hall",
+     1.0,
+     null,
+     null,
+     1.61,
+     null
+    ],
+    [
+     "Dan Burn",
+     0.5,
+     null,
+     null,
+     null,
+     0.41
+    ],
+    [
+     "Jacob Murphy",
+     0.42,
+     null,
+     null,
+     null,
+     0.46
+    ],
+    [
+     "Fabian Schär",
+     0.2,
+     null,
+     null,
+     null,
+     0.76
+    ]
+   ],
+   "LFC": [
+    [
+     "Alexander Isak",
+     0.86,
+     1.14,
+     null,
+     null,
+     null
+    ],
+    [
+     "Florian Wirtz",
+     0.91,
+     0.89,
+     2.05,
+     null,
+     null
+    ],
+    [
+     "Dominik Szoboszlai",
+     0.74,
+     1.05,
+     1.87,
+     null,
+     null
+    ],
+    [
+     "Milos Kerkez",
+     0.91,
+     null,
+     1.79,
+     1.83,
+     null
+    ],
+    [
+     "Víctor Muñoz",
+     0.59,
+     null,
+     null,
+     2.03,
+     null
+    ],
+    [
+     "Alexis Mac Allister",
+     0.8,
+     null,
+     null,
+     null,
+     0.43
+    ],
+    [
+     "Ronald Araujo",
+     0.74,
+     null,
+     null,
+     null,
+     0.38
+    ],
+    [
+     "Bradley Barcola",
+     0.65,
+     null,
+     null,
+     null,
+     0.42
+    ],
+    [
+     "Virgil van Dijk",
+     1.0,
+     null,
+     null,
+     null,
+     0.24
+    ]
+   ],
+   "CFC": [
+    [
+     "Morgan Rogers",
+     0.99,
+     1.01,
+     1.33,
+     1.64,
+     null
+    ],
+    [
+     "Cole Palmer",
+     0.98,
+     0.96,
+     1.43,
+     1.64,
+     null
+    ],
+    [
+     "Pedro Neto",
+     0.83,
+     1.11,
+     1.6,
+     null,
+     0.35
+    ],
+    [
+     "João Pedro",
+     0.72,
+     1.25,
+     null,
+     2.24,
+     null
+    ],
+    [
+     "Estêvão",
+     0.22,
+     1.98,
+     null,
+     null,
+     null
+    ]
+   ],
+   "IPS": [
+    [
+     "Julio Enciso",
+     0.92,
+     1.01,
+     null,
+     1.83,
+     0.32
+    ],
+    [
+     "Saša Lukić",
+     0.68,
+     null,
+     2.29,
+     null,
+     0.41
+    ],
+    [
+     "Abdul Fatawu Issahaku",
+     0.62,
+     null,
+     1.93,
+     null,
+     null
+    ],
+    [
+     "Emersonn",
+     0.74,
+     null,
+     null,
+     2.1,
+     null
+    ],
+    [
+     "Issa Diop",
+     1.0,
+     null,
+     null,
+     null,
+     0.24
+    ]
+   ],
+   "AVL": [
+    [
+     "Nicolas Jackson",
+     0.81,
+     1.05,
+     null,
+     null,
+     null
+    ],
+    [
+     "Johan Manzambi",
+     0.59,
+     0.98,
+     null,
+     null,
+     null
+    ],
+    [
+     "Boubacar Kamara",
+     0.99,
+     null,
+     2.14,
+     2.17,
+     null
+    ],
+    [
+     "Matty Cash",
+     0.79,
+     null,
+     2.19,
+     null,
+     0.59
+    ],
+    [
+     "John McGinn",
+     0.88,
+     null,
+     null,
+     2.75,
+     0.27
+    ],
+    [
+     "Emiliano Buendía",
+     0.78,
+     null,
+     null,
+     2.02,
+     0.35
+    ],
+    [
+     "João Gomes",
+     0.49,
+     null,
+     null,
+     null,
+     0.51
+    ]
+   ],
+   "BRI": [
+    [
+     "Diego Gómez",
+     0.94,
+     0.93,
+     null,
+     null,
+     null
+    ],
+    [
+     "Charalampos Kostoulas",
+     0.68,
+     1.21,
+     null,
+     null,
+     null
+    ],
+    [
+     "Yasin Ayari",
+     0.8,
+     0.99,
+     null,
+     null,
+     null
+    ],
+    [
+     "Pascal Groß",
+     0.98,
+     0.6,
+     1.71,
+     null,
+     0.3
+    ],
+    [
+     "Georginio Rutter",
+     0.33,
+     1.31,
+     null,
+     null,
+     null
+    ],
+    [
+     "Maxim De Cuyper",
+     0.93,
+     null,
+     1.66,
+     null,
+     0.32
+    ],
+    [
+     "Olivier Boscagli",
+     0.88,
+     null,
+     1.63,
+     null,
+     0.47
+    ],
+    [
+     "Luka Vuskovic",
+     0.98,
+     null,
+     1.51,
+     null,
+     null
+    ],
+    [
+     "Chema Andrés",
+     0.65,
+     null,
+     2.26,
+     null,
+     0.5
+    ]
+   ],
+   "FUL": [
+    [
+     "Josh King",
+     0.92,
+     1.01,
+     null,
+     1.71,
+     null
+    ],
+    [
+     "Rodrigo Muniz",
+     0.34,
+     1.42,
+     null,
+     null,
+     null
+    ],
+    [
+     "Timothy Castagne",
+     0.82,
+     null,
+     1.72,
+     null,
+     null
+    ],
+    [
+     "Calvin Bassey",
+     1.0,
+     null,
+     1.4,
+     1.7,
+     0.36
+    ],
+    [
+     "Gonzalo García Torres",
+     0.93,
+     null,
+     1.37,
+     null,
+     null
+    ]
+   ],
+   "COV": [
+    [
+     "Brandon Thomas-Asante",
+     0.64,
+     1.28,
+     null,
+     2.91,
+     null
+    ],
+    [
+     "Jack Rudoni",
+     0.85,
+     0.88,
+     1.67,
+     null,
+     null
+    ],
+    [
+     "Caleb Yirenkyi",
+     0.66,
+     null,
+     2.23,
+     null,
+     null
+    ]
+   ],
+   "ARS": [
+    [
+     "Bukayo Saka",
+     0.83,
+     1.35,
+     null,
+     2.77,
+     null
+    ],
+    [
+     "Kai Havertz",
+     0.82,
+     0.86,
+     null,
+     1.65,
+     null
+    ],
+    [
+     "Martin Ødegaard",
+     0.9,
+     0.64,
+     null,
+     null,
+     null
+    ],
+    [
+     "Noni Madueke",
+     0.59,
+     0.89,
+     null,
+     null,
+     null
+    ],
+    [
+     "Myles Lewis-Skelly",
+     0.56,
+     null,
+     2.05,
+     2.36,
+     null
+    ],
+    [
+     "Ezri Konsa",
+     0.77,
+     null,
+     null,
+     1.94,
+     null
+    ]
+   ],
+   "BRE": [
+    [
+     "Kevin Schade",
+     0.84,
+     0.96,
+     null,
+     1.61,
+     null
+    ],
+    [
+     "Keane Lewis-Potter",
+     0.88,
+     0.66,
+     1.54,
+     null,
+     null
+    ],
+    [
+     "Igor Thiago",
+     0.99,
+     null,
+     1.78,
+     null,
+     0.39
+    ],
+    [
+     "Vitaly Janelt",
+     0.91,
+     null,
+     1.74,
+     null,
+     0.32
+    ],
+    [
+     "Mamadou Sangaré",
+     0.69,
+     null,
+     1.93,
+     null,
+     null
+    ],
+    [
+     "Kristoffer Ajer",
+     1.0,
+     null,
+     null,
+     null,
+     0.24
+    ]
+   ],
+   "HUL": [
+    [
+     "Oli McBurnie",
+     0.98,
+     0.76,
+     1.51,
+     1.91,
+     0.32
+    ],
+    [
+     "Mohamed Belloumi",
+     0.83,
+     0.88,
+     1.8,
+     null,
+     null
+    ],
+    [
+     "Matt Crooks",
+     0.5,
+     null,
+     2.28,
+     null,
+     0.81
+    ],
+    [
+     "Lucas Gourna-Douath",
+     0.34,
+     null,
+     null,
+     null,
+     0.65
+    ],
+    [
+     "Nobel Mendy",
+     0.7,
+     null,
+     null,
+     null,
+     0.4
+    ]
+   ],
+   "NFO": [
+    [
+     "Morgan Gibbs-White",
+     0.93,
+     0.75,
+     null,
+     null,
+     null
+    ],
+    [
+     "James McAtee",
+     0.95,
+     0.71,
+     null,
+     1.86,
+     0.36
+    ],
+    [
+     "Murillo",
+     1.0,
+     null,
+     1.58,
+     null,
+     0.3
+    ],
+    [
+     "Liam Delap",
+     0.73,
+     null,
+     1.85,
+     null,
+     0.46
+    ],
+    [
+     "Neco Williams",
+     0.99,
+     null,
+     null,
+     1.62,
+     null
+    ],
+    [
+     "Ola Aina",
+     0.35,
+     null,
+     null,
+     null,
+     0.51
+    ]
+   ],
+   "CRY": [
+    [
+     "Yéremy Pino",
+     0.76,
+     0.84,
+     null,
+     1.74,
+     0.54
+    ],
+    [
+     "Jørgen Strand Larsen",
+     0.57,
+     1.1,
+     null,
+     null,
+     null
+    ],
+    [
+     "Daniel Muñoz",
+     0.73,
+     null,
+     1.85,
+     null,
+     null
+    ],
+    [
+     "Adam Wharton",
+     0.98,
+     null,
+     null,
+     1.72,
+     null
+    ],
+    [
+     "Quinten Timber",
+     0.54,
+     null,
+     null,
+     2.28,
+     null
+    ],
+    [
+     "Anan Khalaili",
+     0.7,
+     null,
+     null,
+     null,
+     0.4
+    ],
+    [
+     "Jefferson Lerma",
+     0.32,
+     null,
+     null,
+     null,
+     0.54
+    ]
+   ],
+   "TOT": [
+    [
+     "Dominic Solanke",
+     0.58,
+     0.99,
+     null,
+     null,
+     null
+    ],
+    [
+     "James Maddison",
+     0.32,
+     1.35,
+     null,
+     null,
+     null
+    ],
+    [
+     "Omar Marmoush",
+     0.72,
+     null,
+     1.99,
+     null,
+     null
+    ],
+    [
+     "Jan Paul van Hecke",
+     1.0,
+     null,
+     1.49,
+     null,
+     null
+    ],
+    [
+     "Mateus Fernandes",
+     0.5,
+     null,
+     2.34,
+     null,
+     null
+    ],
+    [
+     "Archie Gray",
+     0.81,
+     null,
+     null,
+     1.77,
+     null
+    ],
+    [
+     "Conor Gallagher",
+     0.37,
+     null,
+     null,
+     2.62,
+     null
+    ],
+    [
+     "Mohammed Kudus",
+     0.51,
+     null,
+     null,
+     2.23,
+     null
+    ],
+    [
+     "Micky van de Ven",
+     0.8,
+     null,
+     null,
+     null,
+     0.36
+    ]
+   ],
+   "SUN": [
+    [
+     "Brian Brobbey",
+     0.65,
+     1.01,
+     null,
+     2.04,
+     null
+    ],
+    [
+     "Dan Ballard",
+     0.62,
+     null,
+     1.92,
+     null,
+     null
+    ],
+    [
+     "Reinildo Mandava",
+     0.85,
+     null,
+     1.57,
+     null,
+     null
+    ],
+    [
+     "Enzo Le Fée",
+     0.96,
+     null,
+     null,
+     2.04,
+     null
+    ],
+    [
+     "Granit Xhaka",
+     1.0,
+     null,
+     null,
+     1.97,
+     null
+    ],
+    [
+     "Noah Sadiki",
+     0.95,
+     null,
+     null,
+     1.49,
+     null
+    ]
+   ]
+  },
+  "seriea": {
+   "COM": [
+    [
+     "Anastasios Douvikas",
+     0.82,
+     1.76,
+     null,
+     2.18,
+     null
+    ],
+    [
+     "Nico Paz",
+     0.79,
+     1.58,
+     null,
+     null,
+     null
+    ],
+    [
+     "Martin Baturina",
+     0.46,
+     1.32,
+     null,
+     null,
+     0.47
+    ],
+    [
+     "Yan Couto",
+     0.79,
+     null,
+     null,
+     null,
+     0.33
+    ],
+    [
+     "Assane Diao",
+     0.59,
+     null,
+     null,
+     null,
+     0.4
+    ]
+   ],
+   "VEN": [
+    [
+     "Akor Adams",
+     0.94,
+     1.5,
+     1.34,
+     null,
+     null
+    ],
+    [
+     "John Yeboah",
+     0.87,
+     1.19,
+     null,
+     1.58,
+     null
+    ],
+    [
+     "Kike Pérez",
+     0.96,
+     null,
+     1.9,
+     2.13,
+     0.39
+    ],
+    [
+     "Antoine Hainaut",
+     0.96,
+     null,
+     1.38,
+     null,
+     null
+    ],
+    [
+     "Ridgeciano Haps",
+     0.55,
+     null,
+     null,
+     1.98,
+     null
+    ],
+    [
+     "Matías Moreno",
+     0.58,
+     null,
+     null,
+     null,
+     0.54
+    ],
+    [
+     "Joël Schingtienne",
+     0.66,
+     null,
+     null,
+     null,
+     0.5
+    ],
+    [
+     "Simon Sohm",
+     0.69,
+     null,
+     null,
+     null,
+     0.37
+    ]
+   ],
+   "INT": [
+    [
+     "Marcus Thuram",
+     0.77,
+     1.83,
+     1.64,
+     1.94,
+     null
+    ],
+    [
+     "Nicolò Barella",
+     0.87,
+     1.09,
+     1.49,
+     null,
+     null
+    ],
+    [
+     "Pio Esposito",
+     0.66,
+     1.42,
+     null,
+     2.14,
+     null
+    ],
+    [
+     "Federico Dimarco",
+     0.65,
+     1.07,
+     null,
+     null,
+     null
+    ],
+    [
+     "Lautaro Martínez",
+     0.49,
+     1.41,
+     null,
+     null,
+     0.45
+    ],
+    [
+     "Ange-Yoan Bonny",
+     0.22,
+     2.07,
+     null,
+     null,
+     null
+    ],
+    [
+     "Manuel Akanji",
+     0.82,
+     null,
+     null,
+     null,
+     0.33
+    ]
+   ],
+   "ROM": [
+    [
+     "Donyell Malen",
+     0.67,
+     1.77,
+     null,
+     null,
+     null
+    ],
+    [
+     "Matías Soulé",
+     0.7,
+     1.61,
+     null,
+     null,
+     0.36
+    ],
+    [
+     "Paulo Dybala",
+     0.69,
+     1.15,
+     null,
+     null,
+     null
+    ],
+    [
+     "Bryan Cristante",
+     0.84,
+     null,
+     1.68,
+     null,
+     null
+    ],
+    [
+     "Leonardo Balerdi",
+     0.52,
+     null,
+     1.92,
+     null,
+     null
+    ],
+    [
+     "Niccolò Pisilli",
+     0.42,
+     null,
+     null,
+     null,
+     0.49
+    ],
+    [
+     "Manu Koné",
+     0.57,
+     null,
+     null,
+     null,
+     0.41
+    ],
+    [
+     "Mario Hermoso",
+     0.78,
+     null,
+     null,
+     null,
+     0.34
+    ]
+   ],
+   "ACM": [
+    [
+     "Gonçalo Ramos",
+     0.99,
+     1.26,
+     1.86,
+     1.62,
+     null
+    ],
+    [
+     "Christian Pulisic",
+     0.49,
+     1.26,
+     null,
+     null,
+     null
+    ],
+    [
+     "Koni De Winter",
+     0.98,
+     null,
+     1.35,
+     null,
+     0.29
+    ],
+    [
+     "Mario Gila",
+     0.84,
+     null,
+     null,
+     1.52,
+     null
+    ],
+    [
+     "Strahinja Pavlović",
+     1.0,
+     null,
+     null,
+     null,
+     0.38
+    ],
+    [
+     "Pervis Estupiñán",
+     0.47,
+     null,
+     null,
+     null,
+     0.46
+    ]
+   ],
+   "FRO": [
+    [
+     "Antonio Raimondo",
+     0.92,
+     1.33,
+     1.85,
+     null,
+     0.4
+    ],
+    [
+     "Giacomo Calò",
+     0.96,
+     0.92,
+     1.21,
+     1.85,
+     null
+    ],
+    [
+     "Giorgi Kvernadze",
+     0.93,
+     0.94,
+     null,
+     1.51,
+     0.3
+    ],
+    [
+     "Farès Ghedjemis",
+     0.61,
+     1.38,
+     null,
+     null,
+     null
+    ],
+    [
+     "Ilario Monterisi",
+     0.66,
+     null,
+     2.84,
+     null,
+     null
+    ],
+    [
+     "Patrizio Masini",
+     0.74,
+     null,
+     2.15,
+     null,
+     null
+    ],
+    [
+     "Giorgio Cittadini",
+     0.56,
+     null,
+     2.47,
+     null,
+     null
+    ],
+    [
+     "Romano Schmid",
+     0.87,
+     null,
+     1.31,
+     null,
+     0.31
+    ],
+    [
+     "Anthony Oyono",
+     0.89,
+     null,
+     null,
+     1.65,
+     null
+    ],
+    [
+     "Gabriele Bracaglia",
+     0.88,
+     null,
+     null,
+     null,
+     0.51
+    ],
+    [
+     "Gabriele Calvani",
+     0.85,
+     null,
+     null,
+     null,
+     0.32
+    ]
+   ],
+   "PAR": [
+    [
+     "David Romero",
+     0.5,
+     1.96,
+     null,
+     null,
+     null
+    ],
+    [
+     "El Bilal Touré",
+     0.86,
+     0.99,
+     1.31,
+     1.5,
+     null
+    ],
+    [
+     "Giovanni Fabbian",
+     0.42,
+     null,
+     2.11,
+     null,
+     null
+    ],
+    [
+     "Mandela Keita",
+     0.99,
+     null,
+     1.11,
+     2.74,
+     null
+    ],
+    [
+     "Adrián Bernabé",
+     0.45,
+     null,
+     null,
+     2.54,
+     null
+    ],
+    [
+     "Mariano Troilo",
+     0.99,
+     null,
+     null,
+     null,
+     0.38
+    ],
+    [
+     "Enrico Delprato",
+     1.0,
+     null,
+     null,
+     null,
+     0.28
+    ]
+   ],
+   "ATA": [
+    [
+     "Nikola Krstović",
+     0.78,
+     1.73,
+     1.49,
+     1.85,
+     null
+    ],
+    [
+     "Éderson",
+     0.95,
+     1.01,
+     1.71,
+     1.57,
+     0.29
+    ],
+    [
+     "Marten de Roon",
+     0.42,
+     null,
+     null,
+     null,
+     0.49
+    ]
+   ],
+   "FIO": [
+    [
+     "Franco Mastantuono",
+     0.85,
+     1.31,
+     null,
+     2.42,
+     0.32
+    ],
+    [
+     "Rolando Mandragora",
+     0.7,
+     1.14,
+     null,
+     1.95,
+     null
+    ],
+    [
+     "Moise Kean",
+     0.22,
+     1.84,
+     null,
+     null,
+     null
+    ],
+    [
+     "Radu Drăgușin",
+     1.0,
+     null,
+     1.28,
+     null,
+     null
+    ],
+    [
+     "Cher Ndour",
+     0.95,
+     null,
+     1.33,
+     null,
+     null
+    ],
+    [
+     "Mateo Pellegrino",
+     0.84,
+     null,
+     1.33,
+     1.84,
+     null
+    ],
+    [
+     "Nicolò Fagioli",
+     0.88,
+     null,
+     null,
+     1.47,
+     null
+    ],
+    [
+     "Luca Ranieri",
+     0.43,
+     null,
+     null,
+     null,
+     0.48
+    ]
+   ],
+   "BFC": [
+    [
+     "Federico Bernardeschi",
+     0.77,
+     1.4,
+     null,
+     1.94,
+     0.34
+    ],
+    [
+     "Lewis Ferguson",
+     1.0,
+     null,
+     1.86,
+     1.34,
+     null
+    ],
+    [
+     "Jens Odgaard",
+     0.61,
+     null,
+     1.97,
+     2.34,
+     null
+    ],
+    [
+     "Tommaso Pobega",
+     0.8,
+     null,
+     1.46,
+     null,
+     null
+    ],
+    [
+     "Roberto Piccoli",
+     0.62,
+     null,
+     2.2,
+     2.34,
+     null
+    ],
+    [
+     "Arthur Theate",
+     0.71,
+     null,
+     1.44,
+     null,
+     null
+    ],
+    [
+     "Nicolò Cambiaghi",
+     0.84,
+     null,
+     1.32,
+     3.48,
+     null
+    ],
+    [
+     "Jonathan Rowe",
+     0.56,
+     null,
+     null,
+     2.92,
+     null
+    ],
+    [
+     "Oussama El Azzouzi",
+     0.2,
+     null,
+     null,
+     null,
+     0.75
+    ],
+    [
+     "Torbjørn Heggem",
+     0.7,
+     null,
+     null,
+     null,
+     0.36
+    ]
+   ],
+   "SAS": [
+    [
+     "Domenico Berardi",
+     0.65,
+     1.56,
+     null,
+     null,
+     null
+    ],
+    [
+     "Armand Laurienté",
+     0.9,
+     0.96,
+     null,
+     1.54,
+     null
+    ],
+    [
+     "Kristian Thorstvedt",
+     0.43,
+     1.52,
+     null,
+     2.45,
+     null
+    ],
+    [
+     "Vasilije Adžić",
+     0.51,
+     1.24,
+     null,
+     null,
+     null
+    ],
+    [
+     "Kieron Bowie",
+     0.62,
+     null,
+     1.78,
+     1.98,
+     null
+    ],
+    [
+     "Darryl Bakola",
+     0.79,
+     null,
+     null,
+     1.69,
+     null
+    ],
+    [
+     "Luca Lipani",
+     0.28,
+     null,
+     null,
+     null,
+     0.59
+    ]
+   ],
+   "LAZ": [
+    [
+     "Mattia Zaccagni",
+     0.97,
+     1.19,
+     null,
+     1.83,
+     0.38
+    ],
+    [
+     "Oliver Provstgaard",
+     0.9,
+     null,
+     1.55,
+     null,
+     0.41
+    ],
+    [
+     "Romano Floriani Mussolini",
+     0.9,
+     null,
+     1.26,
+     null,
+     null
+    ],
+    [
+     "Davide Frattesi",
+     0.87,
+     null,
+     null,
+     1.78,
+     null
+    ],
+    [
+     "Gustav Isaksen",
+     0.56,
+     null,
+     null,
+     2.23,
+     null
+    ],
+    [
+     "Kenneth Taylor",
+     0.9,
+     null,
+     null,
+     1.54,
+     null
+    ],
+    [
+     "Nuno Tavares",
+     0.82,
+     null,
+     null,
+     1.53,
+     null
+    ]
+   ],
+   "UDI": [
+    [
+     "Hassane Kamara",
+     0.86,
+     1.19,
+     null,
+     null,
+     null
+    ],
+    [
+     "Jurgen Ekkelenkamp",
+     0.98,
+     0.81,
+     null,
+     null,
+     null
+    ],
+    [
+     "Idrissa Gueye",
+     0.24,
+     1.77,
+     null,
+     null,
+     null
+    ],
+    [
+     "Lennon Miller",
+     0.32,
+     null,
+     2.78,
+     null,
+     null
+    ],
+    [
+     "Jesper Karlström",
+     0.99,
+     null,
+     null,
+     null,
+     0.38
+    ],
+    [
+     "Jakub Piotrowski",
+     0.33,
+     null,
+     null,
+     null,
+     0.56
+    ]
+   ],
+   "MON": [
+    [
+     "Gustavo Varela",
+     0.83,
+     1.22,
+     null,
+     null,
+     null
+    ],
+    [
+     "Jay Robinson",
+     0.56,
+     1.32,
+     null,
+     null,
+     null
+    ],
+    [
+     "Dany Mota",
+     0.4,
+     1.74,
+     null,
+     null,
+     null
+    ],
+    [
+     "Lorenzo Lucchesi",
+     0.72,
+     null,
+     1.69,
+     null,
+     0.36
+    ],
+    [
+     "Eddy Kouadio",
+     0.89,
+     null,
+     1.46,
+     null,
+     0.31
+    ],
+    [
+     "Ebenezer Akinsanmiro",
+     0.73,
+     null,
+     null,
+     1.89,
+     null
+    ],
+    [
+     "Michael Folorunsho",
+     0.54,
+     null,
+     null,
+     2.15,
+     null
+    ],
+    [
+     "Samuele Birindelli",
+     0.99,
+     null,
+     null,
+     null,
+     0.29
+    ]
+   ],
+   "JUV": [
+    [
+     "Douglas Luiz",
+     0.92,
+     0.85,
+     1.8,
+     1.91,
+     null
+    ],
+    [
+     "Francisco Conceição",
+     0.6,
+     1.25,
+     null,
+     null,
+     null
+    ],
+    [
+     "Edon Zhegrova",
+     0.2,
+     2.37,
+     null,
+     null,
+     null
+    ],
+    [
+     "Randal Kolo Muani",
+     0.97,
+     null,
+     1.58,
+     1.65,
+     null
+    ],
+    [
+     "Bremer",
+     1.0,
+     null,
+     1.16,
+     null,
+     null
+    ],
+    [
+     "Nico González",
+     0.49,
+     null,
+     null,
+     2.27,
+     null
+    ],
+    [
+     "Jhon Lucumí",
+     0.79,
+     null,
+     null,
+     null,
+     0.33
+    ]
+   ],
+   "NAP": [
+    [
+     "Rasmus Højlund",
+     0.76,
+     1.07,
+     null,
+     1.62,
+     null
+    ],
+    [
+     "Scott McTominay",
+     0.49,
+     1.41,
+     null,
+     null,
+     null
+    ],
+    [
+     "Matteo Politano",
+     0.61,
+     1.11,
+     null,
+     null,
+     null
+    ],
+    [
+     "Rafa Marín",
+     0.86,
+     null,
+     1.67,
+     null,
+     0.32
+    ],
+    [
+     "Stanislav Lobotka",
+     0.85,
+     null,
+     null,
+     1.81,
+     null
+    ]
+   ],
+   "TOR": [
+    [
+     "Ché Adams",
+     0.57,
+     1.16,
+     null,
+     null,
+     null
+    ],
+    [
+     "Alieu Njie",
+     0.67,
+     null,
+     1.67,
+     2.02,
+     null
+    ],
+    [
+     "Rolando Mandragora",
+     0.6,
+     null,
+     1.72,
+     null,
+     null
+    ],
+    [
+     "Alessio Cacciamani",
+     0.85,
+     null,
+     null,
+     1.91,
+     null
+    ],
+    [
+     "Giovanni Simeone",
+     0.82,
+     null,
+     null,
+     1.86,
+     null
+    ],
+    [
+     "Ardian Ismajli",
+     0.66,
+     null,
+     null,
+     null,
+     0.38
+    ]
+   ],
+   "LEC": [
+    [
+     "Konan N'Dri",
+     0.59,
+     1.2,
+     1.66,
+     null,
+     null
+    ],
+    [
+     "Jamil Siebert",
+     0.78,
+     null,
+     1.56,
+     null,
+     null
+    ],
+    [
+     "Danilo Veiga",
+     1.0,
+     null,
+     1.29,
+     1.52,
+     0.38
+    ],
+    [
+     "Oumar Ngom",
+     0.75,
+     null,
+     1.54,
+     null,
+     null
+    ],
+    [
+     "Youssef Maleh",
+     0.73,
+     null,
+     1.42,
+     null,
+     null
+    ],
+    [
+     "Lassana Coulibaly",
+     0.81,
+     null,
+     null,
+     2.09,
+     null
+    ],
+    [
+     "Gaspar",
+     0.72,
+     null,
+     null,
+     null,
+     0.36
+    ]
+   ],
+   "CAG": [
+    [
+     "Alessandro Romano",
+     0.96,
+     0.82,
+     1.52,
+     null,
+     null
+    ],
+    [
+     "Paul Mendy",
+     0.85,
+     0.9,
+     2.37,
+     null,
+     null
+    ],
+    [
+     "Daniel Maldini",
+     0.79,
+     0.94,
+     null,
+     1.9,
+     null
+    ],
+    [
+     "Juan Rodríguez",
+     0.85,
+     null,
+     1.33,
+     null,
+     null
+    ],
+    [
+     "Alessandro Deiola",
+     0.81,
+     null,
+     null,
+     null,
+     0.54
+    ],
+    [
+     "Zé Pedro",
+     0.84,
+     null,
+     null,
+     null,
+     0.32
+    ]
+   ],
+   "GEN": [
+    [
+     "Mikael Egill Ellertsson",
+     0.97,
+     null,
+     1.22,
+     null,
+     0.29
+    ],
+    [
+     "Junior Messias",
+     0.57,
+     null,
+     null,
+     2.74,
+     null
+    ],
+    [
+     "Milutin Osmajic",
+     0.79,
+     null,
+     null,
+     2.01,
+     null
+    ],
+    [
+     "Leo Østigård",
+     0.97,
+     null,
+     null,
+     null,
+     0.48
+    ],
+    [
+     "Sebastian Otoa",
+     0.31,
+     null,
+     null,
+     null,
+     0.57
+    ],
+    [
+     "Johan Vásquez",
+     0.85,
+     null,
+     null,
+     null,
+     0.32
+    ]
+   ]
+  },
+  "bundesliga": {
+   "SVW": [
+    [
+     "Niclas Füllkrug",
+     0.94,
+     1.98,
+     2.16,
+     null,
+     null
+    ],
+    [
+     "Chuki",
+     0.8,
+     0.97,
+     null,
+     null,
+     null
+    ],
+    [
+     "Mitchell Weiser",
+     0.22,
+     1.83,
+     null,
+     null,
+     null
+    ],
+    [
+     "Marco Grüll",
+     0.99,
+     null,
+     1.55,
+     2.21,
+     0.32
+    ],
+    [
+     "Ludovit Reis",
+     0.95,
+     null,
+     1.24,
+     null,
+     0.33
+    ],
+    [
+     "Marco Friedl",
+     1.0,
+     null,
+     1.12,
+     null,
+     null
+    ]
+   ],
+   "LEV": [
+    [
+     "Patrik Schick",
+     0.83,
+     2.03,
+     null,
+     null,
+     null
+    ],
+    [
+     "Afonso Moreira",
+     0.82,
+     1.34,
+     null,
+     1.87,
+     null
+    ],
+    [
+     "Ibrahim Maza",
+     0.95,
+     1.05,
+     null,
+     1.66,
+     0.32
+    ],
+    [
+     "Facundo Medina",
+     0.87,
+     null,
+     1.57,
+     null,
+     0.35
+    ],
+    [
+     "Miguel Gutiérrez",
+     0.99,
+     null,
+     1.14,
+     null,
+     null
+    ],
+    [
+     "Ezequiel Fernández",
+     0.69,
+     null,
+     null,
+     2.05,
+     null
+    ]
+   ],
+   "BMU": [
+    [
+     "Michael Olise",
+     0.91,
+     2.05,
+     null,
+     2.56,
+     null
+    ],
+    [
+     "Harry Kane",
+     0.68,
+     1.37,
+     null,
+     null,
+     null
+    ],
+    [
+     "Dayot Upamecano",
+     0.93,
+     0.92,
+     1.7,
+     null,
+     0.33
+    ],
+    [
+     "Arijon Ibrahimovic",
+     0.5,
+     1.59,
+     null,
+     null,
+     null
+    ],
+    [
+     "Luis Díaz",
+     0.48,
+     1.62,
+     null,
+     null,
+     null
+    ],
+    [
+     "Nathaniel Brown",
+     0.64,
+     1.15,
+     null,
+     null,
+     null
+    ],
+    [
+     "Ismael Saibari",
+     0.34,
+     1.89,
+     null,
+     null,
+     null
+    ],
+    [
+     "Konrad Laimer",
+     0.56,
+     null,
+     2.03,
+     null,
+     0.32
+    ],
+    [
+     "Aleksandar Pavlovic",
+     0.84,
+     null,
+     1.45,
+     null,
+     null
+    ]
+   ],
+   "SCF": [
+    [
+     "Igor Matanovic",
+     0.81,
+     1.85,
+     null,
+     2.07,
+     null
+    ],
+    [
+     "Yuito Suzuki",
+     0.75,
+     1.02,
+     null,
+     null,
+     null
+    ],
+    [
+     "Derry Scherhant",
+     0.79,
+     0.9,
+     1.83,
+     null,
+     null
+    ],
+    [
+     "Yannik Engelhardt",
+     0.85,
+     null,
+     1.28,
+     null,
+     null
+    ],
+    [
+     "Jordy Makengo",
+     1.0,
+     null,
+     null,
+     2.1,
+     null
+    ],
+    [
+     "Matthias Ginter",
+     1.0,
+     null,
+     null,
+     1.7,
+     null
+    ],
+    [
+     "Niklas Beste",
+     0.77,
+     null,
+     null,
+     1.91,
+     null
+    ],
+    [
+     "Lucas Höler",
+     0.23,
+     null,
+     null,
+     null,
+     0.68
+    ]
+   ],
+   "FCA": [
+    [
+     "Michael Gregoritsch",
+     0.61,
+     2.15,
+     null,
+     null,
+     null
+    ],
+    [
+     "Anton Kade",
+     0.62,
+     1.85,
+     null,
+     null,
+     null
+    ],
+    [
+     "Fabian Rieder",
+     0.99,
+     0.76,
+     1.4,
+     1.51,
+     null
+    ],
+    [
+     "Robin Fellhauer",
+     0.87,
+     null,
+     1.78,
+     null,
+     null
+    ],
+    [
+     "Hennes Behrens",
+     1.0,
+     null,
+     null,
+     2.1,
+     0.31
+    ],
+    [
+     "Rodrigo Ribeiro",
+     0.3,
+     null,
+     null,
+     null,
+     0.61
+    ],
+    [
+     "Noahkai Banks",
+     0.57,
+     null,
+     null,
+     null,
+     0.45
+    ],
+    [
+     "Chrislain Matsima",
+     1.0,
+     null,
+     null,
+     null,
+     0.31
+    ],
+    [
+     "Han-Noah Massengo",
+     0.93,
+     null,
+     null,
+     null,
+     0.33
+    ]
+   ],
+   "M05": [
+    [
+     "Phillip Tietz",
+     0.86,
+     1.68,
+     1.8,
+     null,
+     null
+    ],
+    [
+     "Sheraldo Becker",
+     0.83,
+     1.16,
+     null,
+     null,
+     0.36
+    ],
+    [
+     "Stefan Posch",
+     0.83,
+     null,
+     1.76,
+     null,
+     null
+    ],
+    [
+     "Kacper Potulski",
+     0.78,
+     null,
+     1.84,
+     null,
+     null
+    ],
+    [
+     "Anthony Caci",
+     0.87,
+     null,
+     1.63,
+     null,
+     null
+    ],
+    [
+     "Kaishu Sano",
+     0.98,
+     null,
+     null,
+     1.92,
+     null
+    ],
+    [
+     "Phillipp Mwene",
+     0.97,
+     null,
+     null,
+     1.53,
+     0.52
+    ],
+    [
+     "Alexander Schwolow",
+     0.71,
+     null,
+     null,
+     null,
+     0.39
+    ]
+   ],
+   "VFB": [
+    [
+     "Ermedin Demirovic",
+     0.71,
+     1.71,
+     null,
+     null,
+     0.27
+    ],
+    [
+     "Deniz Undav",
+     0.74,
+     0.94,
+     1.5,
+     null,
+     null
+    ],
+    [
+     "Bilal El Khannouss",
+     0.56,
+     1.15,
+     null,
+     null,
+     null
+    ],
+    [
+     "Jeff Chabot",
+     0.8,
+     null,
+     1.65,
+     null,
+     null
+    ],
+    [
+     "Grischa Prömel",
+     0.76,
+     null,
+     1.39,
+     null,
+     null
+    ],
+    [
+     "Maximilian Mittelstädt",
+     0.84,
+     null,
+     null,
+     1.81,
+     null
+    ],
+    [
+     "Ramon Hendriks",
+     0.72,
+     null,
+     null,
+     1.87,
+     null
+    ],
+    [
+     "Angelo Stiller",
+     0.91,
+     null,
+     null,
+     1.5,
+     null
+    ],
+    [
+     "Atakan Karazor",
+     0.35,
+     null,
+     null,
+     null,
+     0.39
+    ]
+   ],
+   "BVB": [
+    [
+     "Serhou Guirassy",
+     0.97,
+     1.47,
+     1.36,
+     1.74,
+     null
+    ],
+    [
+     "Felix Nmecha",
+     0.86,
+     1.14,
+     null,
+     1.77,
+     null
+    ],
+    [
+     "Waldemar Anton",
+     0.86,
+     null,
+     1.5,
+     null,
+     null
+    ],
+    [
+     "Jobe Bellingham",
+     0.78,
+     null,
+     1.52,
+     null,
+     0.38
+    ],
+    [
+     "Daniel Svensson",
+     0.97,
+     null,
+     null,
+     1.54,
+     null
+    ],
+    [
+     "Julian Ryerson",
+     0.8,
+     null,
+     null,
+     1.75,
+     0.36
+    ],
+    [
+     "Joey Veerman",
+     0.47,
+     null,
+     null,
+     null,
+     0.5
+    ]
+   ],
+   "RBL": [
+    [
+     "Antonio Nusa",
+     0.85,
+     1.45,
+     null,
+     2.01,
+     0.35
+    ],
+    [
+     "Rômulo",
+     0.6,
+     1.69,
+     null,
+     null,
+     null
+    ],
+    [
+     "Christopher Nkunku",
+     0.58,
+     1.53,
+     null,
+     2.15,
+     null
+    ],
+    [
+     "Tidiam Gomis",
+     0.54,
+     1.51,
+     null,
+     null,
+     null
+    ],
+    [
+     "Ezechiel Banzuzi",
+     0.83,
+     0.93,
+     2.21,
+     1.82,
+     null
+    ],
+    [
+     "Neil El Aynaoui",
+     0.78,
+     null,
+     1.54,
+     null,
+     0.37
+    ],
+    [
+     "Brajan Gruda",
+     0.59,
+     null,
+     1.78,
+     2.5,
+     null
+    ],
+    [
+     "David Raum",
+     0.83,
+     null,
+     1.3,
+     null,
+     null
+    ],
+    [
+     "Ridle Baku",
+     0.51,
+     null,
+     null,
+     2.29,
+     null
+    ]
+   ],
+   "SGE": [
+    [
+     "Jonathan Burkardt",
+     0.9,
+     1.29,
+     null,
+     1.83,
+     null
+    ],
+    [
+     "Younes Ebnoutalib",
+     0.77,
+     1.42,
+     null,
+     null,
+     null
+    ],
+    [
+     "Farès Chaïbi",
+     0.7,
+     1.43,
+     null,
+     null,
+     null
+    ],
+    [
+     "Raphael Onyedika",
+     1.0,
+     null,
+     1.46,
+     null,
+     0.51
+    ],
+    [
+     "Keita Kosugi",
+     0.79,
+     null,
+     null,
+     2.23,
+     null
+    ],
+    [
+     "Ritsu Doan",
+     0.77,
+     null,
+     null,
+     2.02,
+     null
+    ],
+    [
+     "Mario Götze",
+     0.28,
+     null,
+     null,
+     null,
+     0.63
+    ]
+   ],
+   "KOE": [
+    [
+     "Said El Mala",
+     0.78,
+     1.39,
+     null,
+     null,
+     null
+    ],
+    [
+     "Marius Bülter",
+     0.64,
+     1.34,
+     null,
+     2.75,
+     null
+    ],
+    [
+     "Mikey Moore",
+     0.66,
+     1.03,
+     null,
+     null,
+     null
+    ],
+    [
+     "Tom Krauß",
+     0.9,
+     null,
+     1.36,
+     null,
+     0.34
+    ],
+    [
+     "Linton Maina",
+     0.78,
+     null,
+     null,
+     2.0,
+     null
+    ],
+    [
+     "Jahmai Simpson-Pusey",
+     1.0,
+     null,
+     null,
+     1.5,
+     null
+    ],
+    [
+     "Ísak Jóhannesson",
+     0.76,
+     null,
+     null,
+     null,
+     0.38
+    ],
+    [
+     "Gideon Mensah",
+     0.53,
+     null,
+     null,
+     null,
+     0.47
+    ]
+   ],
+   "SVE": [
+    [
+     "Lukas Petkov",
+     0.99,
+     1.09,
+     1.54,
+     1.51,
+     null
+    ],
+    [
+     "Maurice Krattenmacher",
+     0.52,
+     1.55,
+     null,
+     3.43,
+     null
+    ],
+    [
+     "Francis Onyeka",
+     0.49,
+     1.5,
+     null,
+     null,
+     null
+    ],
+    [
+     "Cole Campbell",
+     0.46,
+     1.58,
+     null,
+     2.41,
+     null
+    ],
+    [
+     "Lukasz Poreba",
+     1.0,
+     null,
+     1.52,
+     null,
+     null
+    ],
+    [
+     "David Mokwa",
+     0.77,
+     null,
+     1.62,
+     null,
+     null
+    ],
+    [
+     "Felix Keidel",
+     0.97,
+     null,
+     null,
+     null,
+     0.42
+    ],
+    [
+     "Nicolas Kristof",
+     1.0,
+     null,
+     null,
+     null,
+     0.31
+    ]
+   ],
+   "TSG": [
+    [
+     "Adam Hlozek",
+     0.61,
+     1.48,
+     1.64,
+     null,
+     null
+    ],
+    [
+     "Fisnik Asllani",
+     0.55,
+     1.18,
+     null,
+     null,
+     null
+    ],
+    [
+     "Ozan Kabak",
+     0.86,
+     null,
+     2.24,
+     null,
+     0.35
+    ],
+    [
+     "Koki Machida",
+     0.75,
+     null,
+     1.4,
+     null,
+     null
+    ],
+    [
+     "Tim Lemperle",
+     0.55,
+     null,
+     1.77,
+     null,
+     null
+    ],
+    [
+     "Bambasé Conté",
+     0.71,
+     null,
+     null,
+     2.39,
+     null
+    ],
+    [
+     "Vladimír Coufal",
+     0.97,
+     null,
+     null,
+     1.54,
+     null
+    ],
+    [
+     "Wouter Burger",
+     0.81,
+     null,
+     null,
+     null,
+     0.48
+    ],
+    [
+     "Leon Avdullahu",
+     0.98,
+     null,
+     null,
+     null,
+     0.32
+    ]
+   ],
+   "SCH": [
+    [
+     "Adil Aouchiche",
+     0.84,
+     1.09,
+     null,
+     1.75,
+     null
+    ],
+    [
+     "Junior Adamu",
+     0.51,
+     1.24,
+     1.85,
+     null,
+     null
+    ],
+    [
+     "Satoshi Tanaka",
+     0.8,
+     null,
+     1.68,
+     2.2,
+     null
+    ],
+    [
+     "Soufiane El-Faouzi",
+     0.93,
+     null,
+     null,
+     1.58,
+     null
+    ],
+    [
+     "Hasan Kuruçay",
+     0.93,
+     null,
+     null,
+     null,
+     0.33
+    ],
+    [
+     "Junior Dina Ebimbe",
+     0.59,
+     null,
+     null,
+     null,
+     0.44
+    ]
+   ],
+   "HSV": [
+    [
+     "Fábio Vieira",
+     0.53,
+     1.62,
+     null,
+     2.54,
+     null
+    ],
+    [
+     "Martin Adeline",
+     0.71,
+     null,
+     2.06,
+     null,
+     null
+    ],
+    [
+     "Nicolás Capaldo",
+     0.86,
+     null,
+     1.86,
+     2.0,
+     0.35
+    ],
+    [
+     "Otto Stange",
+     0.31,
+     null,
+     3.08,
+     3.09,
+     null
+    ],
+    [
+     "Albert Grønbæk",
+     0.58,
+     null,
+     null,
+     2.4,
+     null
+    ],
+    [
+     "Shafiq Nandja",
+     0.33,
+     null,
+     null,
+     null,
+     0.59
+    ],
+    [
+     "Albert Sambi Lokonga",
+     0.56,
+     null,
+     null,
+     null,
+     0.45
+    ]
+   ],
+   "PAD": [
+    [
+     "Stefano Marino",
+     0.73,
+     1.13,
+     null,
+     null,
+     null
+    ],
+    [
+     "Steffen Tigges",
+     0.41,
+     1.42,
+     null,
+     null,
+     null
+    ],
+    [
+     "Marvin Pieringer",
+     0.47,
+     null,
+     2.64,
+     null,
+     null
+    ],
+    [
+     "Laurin Curda",
+     0.98,
+     null,
+     1.41,
+     null,
+     null
+    ],
+    [
+     "Laurin Ulrich",
+     0.84,
+     null,
+     null,
+     2.36,
+     null
+    ],
+    [
+     "Santiago Castañeda",
+     1.0,
+     null,
+     null,
+     2.1,
+     null
+    ],
+    [
+     "Jano ter Horst",
+     0.94,
+     null,
+     null,
+     null,
+     0.33
+    ]
+   ],
+   "BMG": [
+    [
+     "Wael Mohya",
+     0.75,
+     1.03,
+     null,
+     null,
+     null
+    ],
+    [
+     "Philipp Sander",
+     1.0,
+     null,
+     1.66,
+     null,
+     null
+    ],
+    [
+     "Zento Uno",
+     0.54,
+     null,
+     2.31,
+     null,
+     0.61
+    ],
+    [
+     "Joe Scally",
+     0.88,
+     null,
+     1.39,
+     2.09,
+     0.36
+    ],
+    [
+     "Kevin Diks",
+     0.86,
+     null,
+     1.36,
+     null,
+     0.46
+    ],
+    [
+     "Hugo Bolin",
+     0.89,
+     null,
+     null,
+     1.95,
+     0.23
+    ],
+    [
+     "Shuto Machino",
+     0.32,
+     null,
+     null,
+     null,
+     0.79
+    ],
+    [
+     "Lukas Ullrich",
+     0.8,
+     null,
+     null,
+     null,
+     0.36
+    ],
+    [
+     "Florian Neuhaus",
+     0.45,
+     null,
+     null,
+     null,
+     0.51
+    ]
+   ],
+   "UNI": [
+    [
+     "Tim Skarke",
+     0.49,
+     1.43,
+     null,
+     2.18,
+     0.49
+    ],
+    [
+     "Rani Khedira",
+     0.83,
+     null,
+     1.76,
+     null,
+     null
+    ],
+    [
+     "András Schäfer",
+     0.81,
+     null,
+     1.48,
+     1.99,
+     null
+    ],
+    [
+     "Zeno Van Den Bosch",
+     0.77,
+     null,
+     1.46,
+     null,
+     0.38
+    ],
+    [
+     "Woo-yeong Jeong",
+     0.71,
+     null,
+     null,
+     1.75,
+     null
+    ],
+    [
+     "Felix Uduokhai",
+     0.74,
+     null,
+     null,
+     null,
+     0.5
+    ],
+    [
+     "Janik Haberer",
+     0.57,
+     null,
+     null,
+     null,
+     0.59
+    ]
+   ]
+  },
+  "ligue1": {
+   "PAR": [
+    [
+     "Lassine Sinayoko",
+     0.97,
+     1.68,
+     1.42,
+     1.47,
+     0.29
+    ],
+    [
+     "Luca Koleosho",
+     0.71,
+     1.15,
+     1.64,
+     null,
+     null
+    ],
+    [
+     "Ilan Kebbal",
+     0.87,
+     0.93,
+     1.44,
+     2.39,
+     null
+    ],
+    [
+     "Pablo Pagis",
+     0.88,
+     0.81,
+     1.5,
+     1.91,
+     null
+    ],
+    [
+     "Samir Chergui",
+     0.59,
+     null,
+     2.12,
+     null,
+     0.41
+    ],
+    [
+     "Adama Camara",
+     0.93,
+     null,
+     1.37,
+     null,
+     null
+    ],
+    [
+     "Pierre Lees-Melou",
+     0.98,
+     null,
+     null,
+     1.31,
+     null
+    ],
+    [
+     "Maxime Lopez",
+     0.91,
+     null,
+     null,
+     null,
+     0.31
+    ],
+    [
+     "Hamari Traoré",
+     0.57,
+     null,
+     null,
+     null,
+     0.42
+    ],
+    [
+     "Otávio",
+     0.41,
+     null,
+     null,
+     null,
+     0.5
+    ]
+   ],
+   "REN": [
+    [
+     "Estéban Lepaul",
+     0.75,
+     2.19,
+     null,
+     null,
+     0.35
+    ],
+    [
+     "Boulaye Dia",
+     0.45,
+     1.32,
+     null,
+     null,
+     null
+    ],
+    [
+     "Mousa Tamari",
+     0.59,
+     0.99,
+     null,
+     null,
+     null
+    ],
+    [
+     "Przemyslaw Frankowski",
+     0.76,
+     null,
+     2.23,
+     null,
+     0.35
+    ],
+    [
+     "Adrien Thomasson",
+     0.71,
+     null,
+     1.99,
+     2.0,
+     0.48
+    ],
+    [
+     "Valentin Rongier",
+     0.91,
+     null,
+     1.49,
+     null,
+     null
+    ],
+    [
+     "Mahamadou Nagida",
+     0.74,
+     null,
+     null,
+     1.71,
+     null
+    ],
+    [
+     "Anthony Rouault",
+     0.62,
+     null,
+     null,
+     null,
+     0.39
+    ]
+   ],
+   "OLM": [
+    [
+     "Amine Gouiri",
+     0.96,
+     1.4,
+     null,
+     null,
+     null
+    ],
+    [
+     "Igor Paixão",
+     0.85,
+     0.97,
+     null,
+     1.53,
+     null
+    ],
+    [
+     "Pierre-Emile Højbjerg",
+     0.76,
+     0.82,
+     1.6,
+     null,
+     null
+    ],
+    [
+     "Amine Harit",
+     0.91,
+     0.65,
+     null,
+     1.72,
+     null
+    ],
+    [
+     "Himad Abdelli",
+     0.88,
+     null,
+     1.62,
+     null,
+     null
+    ],
+    [
+     "Timothy Weah",
+     0.86,
+     null,
+     1.56,
+     null,
+     null
+    ],
+    [
+     "Tochukwu Nnadi",
+     0.56,
+     null,
+     null,
+     2.28,
+     null
+    ],
+    [
+     "Angel Gomes",
+     0.66,
+     null,
+     null,
+     null,
+     0.38
+    ]
+   ],
+   "NIC": [
+    [
+     "Elye Wahi",
+     0.81,
+     1.6,
+     null,
+     1.67,
+     0.47
+    ],
+    [
+     "Jonathan Clauss",
+     0.95,
+     0.83,
+     null,
+     null,
+     null
+    ],
+    [
+     "Mohamed Amoura",
+     0.71,
+     0.95,
+     null,
+     null,
+     0.4
+    ],
+    [
+     "Djibril Coulibaly",
+     0.67,
+     null,
+     1.83,
+     null,
+     null
+    ],
+    [
+     "Niels Nkounkou",
+     0.68,
+     null,
+     1.81,
+     null,
+     0.37
+    ],
+    [
+     "Hicham Boudaoui",
+     0.58,
+     null,
+     null,
+     1.84,
+     null
+    ],
+    [
+     "Youssouf Ndayishimiye",
+     0.96,
+     null,
+     null,
+     null,
+     0.3
+    ],
+    [
+     "Mohamed Abdelmonem",
+     0.84,
+     null,
+     null,
+     null,
+     0.32
+    ]
+   ],
+   "RCL": [
+    [
+     "Florian Thauvin",
+     0.98,
+     1.31,
+     null,
+     1.75,
+     0.39
+    ],
+    [
+     "Abdallah Sima",
+     0.48,
+     1.58,
+     null,
+     null,
+     null
+    ],
+    [
+     "Matthieu Udol",
+     0.86,
+     0.68,
+     null,
+     null,
+     null
+    ],
+    [
+     "Ruben Aguilar",
+     0.74,
+     null,
+     1.84,
+     null,
+     null
+    ],
+    [
+     "Rayan Fofana",
+     0.43,
+     null,
+     null,
+     3.42,
+     null
+    ],
+    [
+     "Yassine Titraoui",
+     0.6,
+     null,
+     null,
+     1.9,
+     null
+    ],
+    [
+     "Michal Skoras",
+     0.51,
+     null,
+     null,
+     null,
+     0.44
+    ],
+    [
+     "Samson Baidoo",
+     0.22,
+     null,
+     null,
+     null,
+     0.66
+    ]
+   ],
+   "PSG": [
+    [
+     "Ferran Torres",
+     0.68,
+     1.74,
+     null,
+     1.64,
+     null
+    ],
+    [
+     "Maghnes Akliouche",
+     0.68,
+     1.12,
+     1.82,
+     null,
+     null
+    ],
+    [
+     "Désiré Doué",
+     0.49,
+     1.35,
+     null,
+     null,
+     null
+    ],
+    [
+     "Achraf Hakimi",
+     0.64,
+     1.03,
+     null,
+     null,
+     null
+    ],
+    [
+     "Ousmane Dembélé",
+     0.34,
+     1.83,
+     null,
+     null,
+     null
+    ],
+    [
+     "Vitinha",
+     0.81,
+     null,
+     null,
+     null,
+     0.33
+    ]
+   ],
+   "HAC": [
+    [
+     "Josh Maja",
+     0.73,
+     1.42,
+     null,
+     null,
+     null
+    ],
+    [
+     "Ally Samatta",
+     0.68,
+     1.49,
+     null,
+     null,
+     null
+    ],
+    [
+     "Amir Richardson",
+     0.96,
+     null,
+     2.18,
+     1.86,
+     null
+    ],
+    [
+     "Simon Ebonog",
+     0.98,
+     null,
+     2.06,
+     2.46,
+     null
+    ],
+    [
+     "Djibril Ouziad",
+     0.75,
+     null,
+     null,
+     2.24,
+     null
+    ],
+    [
+     "Fodé Doucouré",
+     0.2,
+     null,
+     null,
+     null,
+     0.78
+    ],
+    [
+     "Mouhamed Lamine Ndiaye",
+     0.23,
+     null,
+     null,
+     null,
+     0.65
+    ],
+    [
+     "Ayumu Seko",
+     0.83,
+     null,
+     null,
+     null,
+     0.32
+    ]
+   ],
+   "STB": [
+    [
+     "Ludovic Ajorque",
+     0.99,
+     1.11,
+     2.41,
+     1.48,
+     0.38
+    ],
+    [
+     "Pathé Mboup",
+     0.87,
+     1.25,
+     2.94,
+     1.62,
+     null
+    ],
+    [
+     "Kamory Doumbia",
+     0.9,
+     0.78,
+     1.4,
+     1.94,
+     0.5
+    ],
+    [
+     "Bradley Locko",
+     1.0,
+     null,
+     null,
+     1.61,
+     0.38
+    ]
+   ],
+   "MAN": [
+    [
+     "Louis Mafouta",
+     0.91,
+     1.19,
+     null,
+     1.38,
+     null
+    ],
+    [
+     "Alexandre Lauray",
+     0.58,
+     null,
+     2.26,
+     null,
+     0.67
+    ],
+    [
+     "Lucas Bretelle",
+     0.69,
+     null,
+     1.81,
+     null,
+     null
+    ],
+    [
+     "Lucas Buadés",
+     0.65,
+     null,
+     null,
+     2.31,
+     null
+    ],
+    [
+     "Noa Boissé",
+     0.63,
+     null,
+     null,
+     null,
+     0.51
+    ],
+    [
+     "Djibril Sidibé",
+     0.39,
+     null,
+     null,
+     null,
+     0.52
+    ]
+   ],
+   "TFC": [
+    [
+     "Casper Tengstedt",
+     0.73,
+     1.33,
+     null,
+     null,
+     null
+    ],
+    [
+     "Jacen Russell-Rowe",
+     0.73,
+     1.33,
+     null,
+     null,
+     null
+    ],
+    [
+     "Thomas Jørgensen",
+     0.98,
+     0.93,
+     1.42,
+     null,
+     null
+    ],
+    [
+     "Santiago Hidalgo",
+     0.35,
+     1.4,
+     null,
+     null,
+     null
+    ],
+    [
+     "Cristian Cásseres Jr.",
+     1.0,
+     null,
+     1.94,
+     1.84,
+     0.38
+    ],
+    [
+     "Rafik Messali",
+     0.66,
+     null,
+     2.1,
+     null,
+     null
+    ],
+    [
+     "Mark McKenzie",
+     1.0,
+     null,
+     1.58,
+     null,
+     null
+    ],
+    [
+     "Christ Tapé",
+     0.99,
+     null,
+     1.49,
+     null,
+     null
+    ],
+    [
+     "Ilyas Azizi",
+     0.47,
+     null,
+     2.4,
+     null,
+     null
+    ],
+    [
+     "Niko Sigur",
+     0.46,
+     null,
+     null,
+     null,
+     0.47
+    ],
+    [
+     "Niklas Schmidt",
+     0.31,
+     null,
+     null,
+     null,
+     0.57
+    ]
+   ],
+   "RCS": [
+    [
+     "Gessime Yassine",
+     0.94,
+     1.07,
+     1.74,
+     2.98,
+     0.39
+    ],
+    [
+     "Conrad Harder",
+     0.51,
+     1.32,
+     null,
+     null,
+     null
+    ],
+    [
+     "Sebastian Nanasi",
+     0.54,
+     1.16,
+     null,
+     null,
+     null
+    ],
+    [
+     "Samuel Amo-Ameyaw",
+     0.28,
+     1.6,
+     null,
+     null,
+     null
+    ],
+    [
+     "Diogo Sousa",
+     0.72,
+     null,
+     1.86,
+     null,
+     null
+    ],
+    [
+     "Jacobo Ortega",
+     0.49,
+     null,
+     2.2,
+     null,
+     null
+    ],
+    [
+     "Pape Demba Diop",
+     0.79,
+     null,
+     null,
+     null,
+     0.44
+    ]
+   ],
+   "AUX": [
+    [
+     "Danny Namaso",
+     0.92,
+     0.98,
+     1.78,
+     null,
+     null
+    ],
+    [
+     "Cameron Archer",
+     0.83,
+     1.06,
+     1.85,
+     null,
+     null
+    ],
+    [
+     "Romain Faivre",
+     0.72,
+     1.19,
+     null,
+     2.47,
+     null
+    ],
+    [
+     "Rémy Labeau Lascary",
+     0.38,
+     1.46,
+     null,
+     null,
+     null
+    ],
+    [
+     "Kévin Danois",
+     0.99,
+     null,
+     1.95,
+     1.77,
+     0.29
+    ],
+    [
+     "Clément Akpa",
+     0.98,
+     null,
+     1.6,
+     1.72,
+     0.29
+    ],
+    [
+     "Lamine Sy",
+     0.97,
+     null,
+     1.51,
+     null,
+     null
+    ]
+   ],
+   "OL": [
+    [
+     "Ernest Nuamah",
+     0.69,
+     1.22,
+     null,
+     1.79,
+     null
+    ],
+    [
+     "Corentin Tolisso",
+     0.88,
+     0.88,
+     null,
+     1.91,
+     null
+    ],
+    [
+     "Zachary Athekame",
+     1.0,
+     null,
+     1.39,
+     1.36,
+     null
+    ],
+    [
+     "Noah Nartey",
+     0.3,
+     null,
+     null,
+     null,
+     0.58
+    ]
+   ],
+   "LIL": [
+    [
+     "Ethan Mbappé",
+     0.63,
+     1.31,
+     null,
+     1.84,
+     null
+    ],
+    [
+     "Ayase Ueda",
+     0.38,
+     1.71,
+     null,
+     null,
+     null
+    ],
+    [
+     "Benjamin André",
+     0.68,
+     null,
+     2.28,
+     1.74,
+     null
+    ],
+    [
+     "Nabil Bentaleb",
+     0.85,
+     null,
+     1.56,
+     null,
+     null
+    ],
+    [
+     "Hákon Arnar Haraldsson",
+     0.85,
+     null,
+     null,
+     1.81,
+     0.34
+    ],
+    [
+     "Romain Perraud",
+     0.84,
+     null,
+     null,
+     1.71,
+     0.43
+    ],
+    [
+     "Maurits Kjærgaard",
+     0.23,
+     null,
+     null,
+     null,
+     0.65
+    ]
+   ],
+   "EST": [
+    [
+     "Renaud Ripart",
+     0.57,
+     1.22,
+     null,
+     2.07,
+     null
+    ],
+    [
+     "Antoine Mille",
+     0.87,
+     null,
+     2.15,
+     null,
+     0.32
+    ],
+    [
+     "Karim Dermane",
+     0.74,
+     null,
+     2.16,
+     null,
+     null
+    ],
+    [
+     "Junior Diaz",
+     1.0,
+     null,
+     1.58,
+     null,
+     0.47
+    ],
+    [
+     "Mouhamed Diop",
+     0.92,
+     null,
+     null,
+     1.77,
+     null
+    ],
+    [
+     "Anis Ouzenadji",
+     0.59,
+     null,
+     null,
+     2.47,
+     null
+    ],
+    [
+     "Jérémy Le Douaron",
+     0.41,
+     null,
+     null,
+     2.33,
+     null
+    ]
+   ],
+   "ASM": [
+    [
+     "Matthis Abline",
+     0.65,
+     1.11,
+     null,
+     1.7,
+     null
+    ],
+    [
+     "Paris Brunner",
+     0.56,
+     1.23,
+     null,
+     null,
+     null
+    ],
+    [
+     "Vanderson",
+     0.93,
+     null,
+     1.86,
+     null,
+     0.3
+    ],
+    [
+     "Nazinho",
+     0.99,
+     null,
+     1.41,
+     1.39,
+     0.38
+    ],
+    [
+     "Denis Zakaria",
+     0.83,
+     null,
+     1.59,
+     null,
+     0.33
+    ],
+    [
+     "Lamine Camara",
+     1.0,
+     null,
+     1.39,
+     3.03,
+     0.29
+    ],
+    [
+     "Aleksandr Golovin",
+     0.98,
+     null,
+     null,
+     null,
+     0.38
+    ]
+   ],
+   "FCL": [
+    [
+     "Mamadou Koné",
+     0.47,
+     1.38,
+     null,
+     null,
+     null
+    ],
+    [
+     "Jean-Victor Makengo",
+     0.95,
+     null,
+     null,
+     2.84,
+     null
+    ],
+    [
+     "Dembo Sylla",
+     0.98,
+     null,
+     null,
+     1.69,
+     null
+    ],
+    [
+     "Arthur Avom",
+     0.82,
+     null,
+     null,
+     1.58,
+     null
+    ],
+    [
+     "Arsène Kouassi",
+     1.0,
+     null,
+     null,
+     null,
+     0.29
+    ],
+    [
+     "Nathaniel Adjei",
+     0.98,
+     null,
+     null,
+     null,
+     0.29
+    ]
+   ],
+   "ANG": [
+    [
+     "Amine El Ouazzani",
+     0.61,
+     0.97,
+     null,
+     2.15,
+     null
+    ],
+    [
+     "Prosper Peter",
+     0.51,
+     1.11,
+     null,
+     2.13,
+     null
+    ],
+    [
+     "Yassin Belkhdim",
+     0.89,
+     null,
+     1.71,
+     null,
+     0.31
+    ],
+    [
+     "Branco van den Boomen",
+     1.0,
+     null,
+     1.48,
+     null,
+     0.29
+    ],
+    [
+     "Jordan Lefort",
+     0.83,
+     null,
+     1.48,
+     null,
+     null
+    ],
+    [
+     "Amine Sbaï",
+     0.89,
+     null,
+     null,
+     1.69,
+     null
+    ],
+    [
+     "Jim Allevinah",
+     0.6,
+     null,
+     null,
+     2.07,
+     null
+    ]
+   ]
+  }
  }
 }

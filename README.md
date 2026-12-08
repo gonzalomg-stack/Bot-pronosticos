@@ -10,6 +10,8 @@ Eliges un partido (o lo escribes en el chat, por ejemplo «Barça - City» o «B
 - **Tarjetas**: amarillas esperadas, quién ve más, líneas totales y por equipo, probabilidad de roja
 - **Descanso**: 1X2 al descanso, goles en la primera parte y descanso/final
 - **Hándicap**: hándicap asiático de −1,5 a +1,5 para los dos equipos
+- **Jugadores**: probabilidad de marcar, tiros a puerta, faltas hechas, faltas recibidas y tarjeta de cada jugador, con la opción de marcar a quien no juega
+
 
 Además: recomendación con nivel de confianza, ajustes de forma, bajas, árbitro, derbi y campo neutral, y un comparador para ver si la cuota de tu casa tiene valor en cualquier mercado.
 
@@ -41,6 +43,12 @@ Para publicarla gratis con GitHub Pages: *Settings → Pages → Deploy from a b
    - LaLiga: córners totales en sus partidos (APWin) y amarillas por partido (ESPN). El total del partido es `media + (equipo local − media) + (visitante − media)`.
    - Premier, Serie A, Bundesliga y Ligue 1 usan todavía solo la media de la competición.
 
+10. **Jugadores**: de cada una de las cinco ligas se guardan los 50 primeros de playerstats.football en tiros a puerta, faltas cometidas, faltas recibidas y amarillas, con sus minutos (`modelo/jugadores/<liga>.txt`). `modelo/jugadores.py` pasa cada dato a «por 90 minutos», suavizado hacia la mediana de su lista con 270 minutos de peso, y calcula qué parte de los minutos de su equipo juega cada uno.
+    - Tiros a puerta esperados = tasa × minutos habituales × (goles esperados del equipo en el partido / goles esperados contra un rival medio)^0,8.
+    - Probabilidad de marcar = 1 − e^(−tiros a puerta esperados × 0,3 × factor del partido).
+    - Faltas hechas y tarjetas suben si su equipo es el más débil (hasta +25 %), con árbitro estricto o en derbi; las faltas recibidas suben si su equipo es el más fuerte.
+    - En la Champions se usan los datos de liga; los equipos de fuera de las cinco grandes ligas no tienen datos de jugadores.
+
 Los datos por equipo están en `stats` dentro de cada competición en `modelo/datos.json`: `[partidos, córners a favor por partido, córners totales en sus partidos, amarillas por partido]`.
 
 Los parámetros de goles se ajustaron con 67 partidos (49 de liga y 18 de la jornada 6 de Champions): el modelo queda a 4,2 y 3,7 puntos de media de las probabilidades de referencia externas.
@@ -59,6 +67,7 @@ Los parámetros de goles se ajustaron con 67 partidos (49 de liga y 18 de la jor
 Los datos viven en `modelo/datos.json` (fecha `updated`, victorias, empates y derrotas, próxima jornada, medias y datos por equipo) y `modelo/niveles.json` (nivel de plantilla). `index.html` se genera a partir de `plantilla.html`:
 
 ```bash
+python3 modelo/jugadores.py   # pasa las listas de jugadores a datos.json
 python3 modelo/construir.py   # genera index.html con los datos
 python3 modelo/validar.py     # comprueba que todo cuadra
 ```

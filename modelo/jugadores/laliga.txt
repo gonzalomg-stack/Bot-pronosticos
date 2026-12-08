@@ -1,0 +1,204 @@
+## sot
+Kylian Mbappé|Real Madrid|895|29
+Raphinha|FC Barcelona|661|17
+Lamine Yamal|FC Barcelona|831|16
+Ante Budimir|Osasuna|772|15
+Antony|Real Betis|601|14
+Yassir Zabiri|Racing Santander|653|13
+Sergio Camello|Rayo Vallecano|606|12
+Georges Mikautadze|Villarreal|491|12
+Iván Romero|Levante|693|11
+Anthony Gordon|FC Barcelona|581|11
+Lucas Boyé|Deportivo Alavés|728|10
+Fer Niño|Elche|627|10
+Pierre-Emerick Aubameyang|Deportivo La Coruña|560|10
+Álex Baena|Atlético de Madrid|616|10
+Fermín López|FC Barcelona|612|9
+Mikel Oyarzabal|Real Sociedad|693|9
+Roberto Fernández|Espanyol|867|9
+Jonathan David|Atlético de Madrid|296|9
+Mariano Díaz|Deportivo Alavés|443|9
+Arda Güler|Real Madrid|594|8
+Roger Brugué|Levante|742|8
+Lucas Cepeda|Elche|383|8
+Isco|Real Betis|469|8
+Sergio Canales|Racing Santander|733|8
+Alberto Moleiro|Villarreal|611|8
+Ayoze Pérez|Villarreal|590|8
+Iñaki Williams|Athletic Club|585|7
+Alejandro Grimaldo|Atlético de Madrid|759|7
+Karim Adeyemi|FC Barcelona|328|7
+Chupe|Málaga|756|7
+Hugo González|Celta de Vigo|295|7
+Kang-in Lee|Atlético de Madrid|631|7
+Jude Bellingham|Real Madrid|779|7
+Vinicius Junior|Real Madrid|585|7
+Cucho Hernández|Real Betis|589|7
+Ramón Terrats|Getafe|727|7
+Nicolas Pépé|Villarreal|423|7
+Robert Navarro|Athletic Club|488|7
+Luka Sucic|Real Sociedad|703|7
+Pablo García|Real Betis|328|6
+Gonçalo Guedes|Real Sociedad|437|6
+Andrés Martín|Racing Santander|379|6
+Jonathan Asp Jensen|Deportivo La Coruña|258|6
+Julián Alvarez|Atlético de Madrid|261|6
+Orri Óskarsson|Real Sociedad|476|6
+Arnaut Danjuma|Valencia|750|6
+Pape Gueye|Villarreal|719|6
+Martín Satriano|Getafe|752|6
+Raúl García|Osasuna|464|6
+Adrián Dela|Levante|701|6
+## fc
+Jon Aramburu|Real Sociedad|920|33
+Lucas Boyé|Deportivo Alavés|997|31
+Lucien Agoumé|Sevilla|1310|28
+Roberto Fernández|Espanyol|1310|28
+Javi Hernández|Espanyol|1025|28
+Nemanja Gudelj|Getafe|1004|26
+Dani Requena|Levante|814|26
+Gonzalo Villar|Elche|1094|25
+Marc Roca|Real Betis|1046|24
+Gabriel Suazo|Sevilla|1347|24
+Omar El Hilali|Espanyol|1245|24
+Santi Comesaña|Villarreal|776|23
+Fermín López|FC Barcelona|934|23
+Álex Baena|Atlético de Madrid|1050|22
+Ante Budimir|Osasuna|1175|21
+Orel Mangala|Getafe|952|21
+Pablo Ibáñez|Deportivo Alavés|1183|21
+Mario Martín|Getafe|783|21
+Juan Iglesias|Sevilla|1326|20
+Antonio Blanco|Deportivo Alavés|1110|20
+Abde Rebbach|Deportivo Alavés|1079|20
+Martín Satriano|Getafe|1151|20
+Beñat Gerenabarrena|Athletic Club|784|20
+Lorenzo Amatucci|Deportivo La Coruña|1026|20
+Pablo Maffeo|Valencia|881|19
+Guido Rodríguez|Valencia|886|19
+Kang-in Lee|Atlético de Madrid|982|19
+Jon Ander Olasagasti|Levante|1246|19
+César Tárrega|Valencia|960|19
+Álex Berenguer|Athletic Club|978|18
+Jorge de Frutos|Rayo Vallecano|941|18
+Alejandro Catena|Osasuna|1170|18
+Jon Moncayola|Osasuna|1149|18
+Luismi Cruz|Deportivo La Coruña|764|18
+Kike Salas|Sevilla|1168|18
+Yoel Lago|Celta de Vigo|1034|18
+Jon Martín|Real Sociedad|1148|18
+Florian Lejeune|Rayo Vallecano|1260|17
+Umar Sadiq|Valencia|505|17
+Pape Gueye|Villarreal|1079|17
+Tete Morente|Elche|551|17
+Pathé Ciss|Rayo Vallecano|1170|17
+Giacomo Quagliata|Deportivo La Coruña|1200|17
+David Larrubia|Málaga|1211|17
+Robbie Ure|Sevilla|618|17
+Javi Guerra|Valencia|1243|17
+Sebastián Boselli|Getafe|515|17
+Giuliano Simeone|Atlético de Madrid|1214|17
+Lamine Yamal|FC Barcelona|1237|17
+Bil Nsongo|Deportivo La Coruña|1032|17
+## fd
+Jude Bellingham|Real Madrid|779|29
+Gonzalo Villar|Elche|780|23
+Vinicius Junior|Real Madrid|585|23
+Ramón Terrats|Getafe|727|23
+Pablo Ibáñez|Deportivo Alavés|851|21
+Iñigo Vicente|Racing Santander|811|21
+Germán Valera|Elche|842|20
+Martín Satriano|Getafe|752|20
+Tajon Buchanan|Villarreal|465|17
+Pape Gueye|Villarreal|719|17
+Ante Budimir|Osasuna|682|17
+Sergio Canales|Racing Santander|733|17
+Sergio Camello|Rayo Vallecano|606|17
+Rafita Garrido|Málaga|831|17
+Iván Romero|Levante|693|16
+Lamine Yamal|FC Barcelona|831|16
+Giacomo Quagliata|Deportivo La Coruña|818|16
+Robbie Ure|Sevilla|520|15
+Jorge Salinas|Racing Santander|807|15
+Johan Mojica|Getafe|720|15
+Arda Güler|Real Madrid|593|15
+Lucas Boyé|Deportivo Alavés|728|15
+Nahuel Tenaglia|Deportivo Alavés|856|15
+Kylian Mbappé|Real Madrid|895|15
+Williot Swedberg|Celta de Vigo|407|14
+Ayoze Pérez|Villarreal|590|14
+Miguel Ángel Sierra Ortega|Sevilla|567|14
+Jon Aramburu|Real Sociedad|625|13
+Giuliano Simeone|Atlético de Madrid|681|13
+Fer Niño|Elche|627|13
+Juan Iglesias|Sevilla|792|13
+Mikel Oyarzabal|Real Sociedad|693|13
+Toni Martínez|Deportivo Alavés|499|13
+Joaquín Muñoz|Málaga|473|13
+Roberto Fernández|Espanyol|867|13
+Bryan Zaragoza|Espanyol|367|13
+Javi Hernández|Espanyol|767|13
+Isco|Real Betis|469|13
+Ferran Jutglà|Celta de Vigo|582|12
+Luismi Cruz|Deportivo La Coruña|550|12
+Yangel Herrera|Real Sociedad|512|12
+Mario Soriano|Deportivo La Coruña|778|12
+Filip Ugrinic|Valencia|586|12
+Aleix Febas|Celta de Vigo|375|12
+Yan Diomande|Real Madrid|546|12
+Guido Rodríguez|Valencia|582|12
+Yoel Lago|Celta de Vigo|854|12
+Hugo Rincón|Athletic Club|367|11
+Kang-in Lee|Atlético de Madrid|631|11
+Mario Martín|Getafe|554|11
+## yc
+Nemanja Gudelj|Getafe|1004|5
+Ibrahima Konaté|Real Madrid|1170|5
+Iñigo Ruiz de Galarreta Etxeberria|Athletic Club|548|5
+Johan Mojica|Getafe|1073|5
+Igor Zubeldia|Real Sociedad|744|5
+Guido Rodríguez|Valencia|886|5
+Pathé Ciss|Rayo Vallecano|1170|5
+Sergio Camello|Rayo Vallecano|909|5
+Jon Moncayola|Osasuna|1149|5
+Isaac Romero|Sevilla|480|5
+Ramón Terrats|Getafe|1072|5
+Jon Aramburu|Real Sociedad|920|5
+Clemens Riedel|Espanyol|723|5
+Marc Pubill|Atlético de Madrid|944|5
+Yoel Lago|Celta de Vigo|1034|5
+Beñat Gerenabarrena|Athletic Club|784|5
+Renato Veiga|Villarreal|1131|5
+Roger Hinojo|Espanyol|845|5
+Jorge Salinas|Racing Santander|1167|5
+Marcos Alonso|Celta de Vigo|919|4
+Pablo Maffeo|Valencia|881|4
+Yuri Berchiche|Athletic Club|993|4
+Enes Ünal|Getafe|1057|4
+Unai López|Rayo Vallecano|1144|4
+José María Giménez|Atlético de Madrid|1039|4
+Pepelu|Valencia|1280|4
+Edu Expósito|Espanyol|1076|4
+Kike Barja|Osasuna|334|4
+Santi Comesaña|Villarreal|776|4
+Yangel Herrera|Real Sociedad|512|4
+Juan Iglesias|Sevilla|1326|4
+Gonzalo Villar|Elche|1094|4
+Iñigo Vicente|Racing Santander|1236|4
+Adrián Dela|Levante|1034|4
+Álex Baena|Atlético de Madrid|1050|4
+Giacomo Quagliata|Deportivo La Coruña|1200|4
+Lucien Agoumé|Sevilla|1310|4
+Pablo Ramón|Racing Santander|996|4
+Abde Rebbach|Deportivo Alavés|1079|4
+Carlos Puga|Málaga|795|4
+David Larrubia|Málaga|1211|4
+Javi Rueda|Celta de Vigo|884|4
+Federico Redondo|Elche|915|4
+Andrés Castrín|Sevilla|1126|4
+Fermín López|FC Barcelona|934|4
+Mario Martín|Getafe|783|4
+Lorenzo Amatucci|Deportivo La Coruña|1026|4
+Lamine Yamal|FC Barcelona|1237|4
+Dani Requena|Levante|814|4
+Yassir Zabiri|Racing Santander|1069|4

@@ -1,0 +1,204 @@
+## sot
+Niclas Füllkrug|Werder Bremen|1016|24
+Patrik Schick|Bayer 04 Leverkusen|893|22
+Michael Olise|Bayern München|882|22
+Igor Matanovic|SC Freiburg|859|19
+Michael Gregoritsch|FC Augsburg|660|18
+Phillip Tietz|FSV Mainz 05|924|18
+Ermedin Demirovic|VfB Stuttgart|744|15
+Anton Kade|FC Augsburg|665|15
+Serhou Guirassy|Borussia Dortmund|849|14
+Antonio Nusa|RB Leipzig|867|14
+Jonathan Burkardt|Eintracht Frankfurt|938|13
+Rômulo|RB Leipzig|648|13
+Afonso Moreira|Bayer 04 Leverkusen|889|13
+Younes Ebnoutalib|Eintracht Frankfurt|828|13
+Said El Mala|FC Köln|846|13
+Lukas Petkov|Elversberg|1068|12
+Farès Chaïbi|Eintracht Frankfurt|752|12
+Harry Kane|Bayern München|734|11
+Christopher Nkunku|RB Leipzig|628|11
+Felix Nmecha|Borussia Dortmund|930|11
+Adam Hlozek|TSG Hoffenheim|656|11
+Sheraldo Becker|FSV Mainz 05|835|10
+Luis Díaz|Bayern München|521|10
+Marius Bülter|FC Köln|691|10
+Adil Aouchiche|Schalke 04|903|10
+Arijon Ibrahimovic|Bayern München|535|10
+Maurice Krattenmacher|Elversberg|561|10
+Ibrahim Maza|Bayer 04 Leverkusen|956|10
+Tidiam Gomis|RB Leipzig|580|10
+Fábio Vieira|Hamburger SV|466|9
+Ismael Saibari|Bayern München|362|9
+Stefano Marino|Paderborn|785|9
+Francis Onyeka|Elversberg|525|9
+Yuito Suzuki|SC Freiburg|812|8
+Nathaniel Brown|Bayern München|694|8
+Cole Campbell|Elversberg|430|8
+Chuki|Werder Bremen|867|8
+Wael Mohya|Borussia Mönchengladbach|805|8
+Dayot Upamecano|Bayern München|836|7
+Tim Skarke|FC Union Berlin|438|7
+Steffen Tigges|Paderborn|443|7
+Deniz Undav|VfB Stuttgart|804|7
+Junior Adamu|Schalke 04|551|7
+Fabian Rieder|FC Augsburg|1073|7
+Fisnik Asllani|TSG Hoffenheim|590|7
+Derry Scherhant|SC Freiburg|852|7
+Bilal El Khannouss|VfB Stuttgart|610|7
+Ezechiel Banzuzi|RB Leipzig|823|7
+Mikey Moore|FC Köln|718|7
+Mitchell Weiser|Werder Bremen|236|6
+## fc
+Niclas Füllkrug|Werder Bremen|1016|26
+Ozan Kabak|TSG Hoffenheim|811|22
+Ezechiel Banzuzi|RB Leipzig|823|22
+Philipp Sander|Borussia Mönchengladbach|1080|20
+Phillip Tietz|FSV Mainz 05|924|19
+Robin Fellhauer|FC Augsburg|936|19
+Martin Adeline|Hamburger SV|771|19
+Rani Khedira|FC Union Berlin|900|18
+Stefan Posch|FSV Mainz 05|898|18
+Lukas Petkov|Elversberg|1068|18
+Marvin Pieringer|Paderborn|510|18
+Lukasz Poreba|Elversberg|1080|18
+Derry Scherhant|SC Freiburg|852|18
+Kacper Potulski|FSV Mainz 05|845|18
+Anthony Caci|FSV Mainz 05|936|17
+Raphael Onyedika|Eintracht Frankfurt|1075|17
+Zento Uno|Borussia Mönchengladbach|581|17
+Dayot Upamecano|Bayern München|836|16
+Jeff Chabot|VfB Stuttgart|867|16
+Laurin Curda|Paderborn|1057|16
+Fabian Rieder|FC Augsburg|1073|16
+Waldemar Anton|Borussia Dortmund|925|15
+Konrad Laimer|Bayern München|610|15
+David Mokwa|Elversberg|835|15
+András Schäfer|FC Union Berlin|876|14
+Facundo Medina|Bayer 04 Leverkusen|813|14
+Marco Grüll|Werder Bremen|827|14
+Joe Scally|Borussia Mönchengladbach|952|14
+Neil El Aynaoui|RB Leipzig|833|14
+Nicolás Capaldo|Hamburger SV|641|14
+Jobe Bellingham|Borussia Dortmund|843|14
+Aleksandar Pavlovic|Bayern München|904|14
+Deniz Undav|VfB Stuttgart|804|13
+Ludovit Reis|Werder Bremen|1029|13
+Tom Krauß|FC Köln|911|13
+Satoshi Tanaka|Schalke 04|686|13
+Brajan Gruda|RB Leipzig|633|13
+Zeno Van Den Bosch|FC Union Berlin|829|13
+Otto Stange|Hamburger SV|251|13
+Kevin Diks|Borussia Mönchengladbach|844|12
+Serhou Guirassy|Borussia Dortmund|849|12
+Marco Friedl|Werder Bremen|1080|12
+Grischa Prömel|VfB Stuttgart|824|12
+David Raum|RB Leipzig|900|12
+Koki Machida|TSG Hoffenheim|815|12
+Junior Adamu|Schalke 04|551|12
+Miguel Gutiérrez|Bayer 04 Leverkusen|1064|12
+Adam Hlozek|TSG Hoffenheim|656|12
+Yannik Engelhardt|SC Freiburg|915|12
+Tim Lemperle|TSG Hoffenheim|589|12
+## fd
+Michael Olise|FC Bayern München|573|18
+Maurice Krattenmacher|Elversberg|307|16
+Marco Grüll|Werder Bremen|625|16
+Laurin Ulrich|Paderborn|532|15
+Hennes Behrens|FC Augsburg|630|15
+Santiago Castañeda|Paderborn|630|15
+Jordy Makengo|SC Freiburg|630|15
+Marius Bülter|FC Köln|385|14
+Kaishu Sano|FSV Mainz 05|619|13
+Satoshi Tanaka|Schalke 04|507|13
+Keita Kosugi|Eintracht Frankfurt|496|13
+Bambasé Conté|TSG Hoffenheim|447|13
+Nicolás Capaldo|Hamburger SV|540|12
+Igor Matanovic|SC Freiburg|512|12
+Antonio Nusa|RB Leipzig|538|12
+Joe Scally|Borussia Mönchengladbach|507|12
+Hugo Bolin|Borussia Mönchengladbach|562|12
+Ritsu Doan|Eintracht Frankfurt|488|11
+Linton Maina|FC Köln|494|11
+Fábio Vieira|Hamburger SV|332|11
+Matthias Ginter|SC Freiburg|630|11
+Jonathan Burkardt|Eintracht Frankfurt|568|11
+Serhou Guirassy|Borussia Dortmund|611|11
+Albert Grønbæk|Hamburger SV|368|11
+Maximilian Mittelstädt|VfB Stuttgart|528|10
+Ezequiel Fernández|Bayer 04 Leverkusen|434|10
+András Schäfer|FC Union Berlin|454|10
+Ibrahim Maza|Bayer 04 Leverkusen|600|10
+Brajan Gruda|RB Leipzig|307|10
+Otto Stange|Hamburger SV|197|10
+Afonso Moreira|Bayer 04 Leverkusen|501|10
+Niklas Beste|SC Freiburg|483|10
+Ezechiel Banzuzi|RB Leipzig|521|10
+Cole Campbell|Elversberg|290|9
+Ridle Baku|RB Leipzig|321|9
+Soufiane El-Faouzi|Schalke 04|583|9
+Fabian Rieder|FC Augsburg|623|9
+Daniel Svensson|Borussia Dortmund|608|9
+Phillipp Mwene|FSV Mainz 05|614|9
+Julian Ryerson|Borussia Dortmund|503|9
+Adil Aouchiche|Schalke 04|502|9
+Felix Nmecha|Borussia Dortmund|494|9
+Vladimír Coufal|TSG Hoffenheim|609|9
+Christopher Nkunku|RB Leipzig|359|9
+Jahmai Simpson-Pusey|FC Köln|630|9
+Ramon Hendriks|VfB Stuttgart|452|9
+Lukas Petkov|Elversberg|623|9
+Tim Skarke|FC Union Berlin|308|8
+Woo-yeong Jeong|FC Union Berlin|450|8
+Angelo Stiller|VfB Stuttgart|573|8
+## yc
+Phillipp Mwene|FSV Mainz 05|614|4
+Raphael Onyedika|Eintracht Frankfurt|630|4
+Felix Uduokhai|FC Union Berlin|469|3
+Janik Haberer|FC Union Berlin|362|3
+Felix Keidel|Elversberg|613|3
+Kevin Diks|Borussia Mönchengladbach|540|3
+Shuto Machino|Borussia Mönchengladbach|199|3
+Wouter Burger|TSG Hoffenheim|511|3
+Ibrahim Maza|Bayer 04 Leverkusen|600|2
+Lukas Ullrich|Borussia Mönchengladbach|505|2
+Mario Götze|Eintracht Frankfurt|178|2
+Ísak Jóhannesson|FC Köln|476|2
+Gideon Mensah|FC Köln|334|2
+Tom Krauß|FC Köln|565|2
+Zeno Van Den Bosch|FC Union Berlin|469|2
+Florian Neuhaus|Borussia Mönchengladbach|282|2
+Alexander Schwolow|FSV Mainz 05|450|2
+Rodrigo Ribeiro|FC Augsburg|189|2
+Nicolás Capaldo|Hamburger SV|540|2
+Shafiq Nandja|Hamburger SV|207|2
+Ludovit Reis|Werder Bremen|582|2
+Marco Grüll|Werder Bremen|625|2
+Hasan Kuruçay|Schalke 04|586|2
+Hennes Behrens|FC Augsburg|630|2
+Sheraldo Becker|FSV Mainz 05|524|2
+Neil El Aynaoui|RB Leipzig|493|2
+Joey Veerman|Borussia Dortmund|295|2
+Dayot Upamecano|FC Bayern München|586|2
+Noahkai Banks|FC Augsburg|360|2
+Jobe Bellingham|Borussia Dortmund|471|2
+Nicolas Kristof|Elversberg|630|2
+Leon Avdullahu|TSG Hoffenheim|620|2
+Lucas Höler|SC Freiburg|142|2
+Jano ter Horst|Paderborn|594|2
+Chrislain Matsima|FC Augsburg|630|2
+Zento Uno|Borussia Mönchengladbach|191|2
+Antonio Nusa|RB Leipzig|538|2
+Tim Skarke|FC Union Berlin|308|2
+Julian Ryerson|Borussia Dortmund|503|2
+Albert Sambi Lokonga|Hamburger SV|353|2
+Facundo Medina|Bayer 04 Leverkusen|545|2
+Joe Scally|Borussia Mönchengladbach|507|2
+Han-Noah Massengo|FC Augsburg|586|2
+Junior Dina Ebimbe|Schalke 04|372|2
+Ozan Kabak|TSG Hoffenheim|541|2
+Amara Condé|Elversberg|20|1
+Konrad Laimer|FC Bayern München|329|1
+Hugo Bolin|Borussia Mönchengladbach|562|1
+Atakan Karazor|VfB Stuttgart|221|1
+Ermedin Demirovic|VfB Stuttgart|446|1

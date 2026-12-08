@@ -33,21 +33,25 @@ Para publicarla gratis con GitHub Pages: *Settings → Pages → Deploy from a b
 3. **Marcadores**: Poisson con corrección Dixon-Coles (ρ = −0,027) hasta 10-10. De ahí salen el 1X2, los goles, el hándicap asiático y el primer gol.
 4. **Champions**: la fuerza usa los puntos de la fase de liga, el nivel (0,419 por punto de nivel) y la forma en la liga doméstica (×0,556). Ventaja de local: 0,32 goles. Media: 1,55 goles por equipo.
 5. **Descanso**: la primera parte tiene el 45 % de los goles esperados. El descanso/final se reescala para que cuadre con el 1X2 final.
-6. **Córners**: media de la competición (FootyStats 2024/25), repartida según la diferencia de fuerza (+7 % de reparto por cada gol de diferencia). Binomial negativa con varianza 1,3 × media.
-7. **Tarjetas**: media de amarillas y rojas de la competición (temporadas 2024/25 y 2025/26). El visitante y el equipo más débil ven más; los partidos igualados, los derbis (+15 %) y un árbitro estricto (+20 %) suben el total. Binomial negativa con varianza 1,35 × media.
+6. **Córners**: media de la competición, repartida según la diferencia de fuerza (+7 % de reparto por cada gol de diferencia). Binomial negativa con varianza 1,3 × media.
+7. **Tarjetas**: media de amarillas y rojas de la competición. El visitante y el equipo más débil ven más; los partidos igualados, los derbis (+15 %) y un árbitro estricto (+20 %) suben el total. Binomial negativa con varianza 1,35 × media.
+8. **Datos por equipo (Champions y LaLiga)**: cada equipo tiene sus medias de esta temporada, con un peso `partidos / (partidos + 6)`:
+   - Champions: córners que saca y amarillas que ve por partido (StatMuse, 5 jornadas). Como los córners ya reflejan la fuerza, el reparto por fuerza baja a +3,5 % por gol.
+   - LaLiga: córners totales en sus partidos (APWin) y amarillas por partido (ESPN). El total del partido es `media + (equipo local − media) + (visitante − media)`.
+   - Premier, Serie A, Bundesliga y Ligue 1 usan todavía solo la media de la competición.
 
-Córners y tarjetas son estimaciones por competición, no por equipo: úsalas con más prudencia que el 1X2.
+Los datos por equipo están en `stats` dentro de cada competición en `modelo/datos.json`: `[partidos, córners a favor por partido, córners totales en sus partidos, amarillas por partido]`.
 
 Los parámetros de goles se ajustaron con 67 partidos (49 de liga y 18 de la jornada 6 de Champions): el modelo queda a 4,2 y 3,7 puntos de media de las probabilidades de referencia externas.
 
 | Competición | Goles/equipo | Córners (local–visitante) | Amarillas | Rojas |
 |---|---|---|---|---|
-| LaLiga | 1,30 | 5,2 – 4,1 | 4,2 | 0,29 |
+| LaLiga | 1,30 | 5,58 – 4,40 | 4,43 | 0,26 |
 | Premier League | 1,42 | 5,51 – 4,89 | 3,7 | 0,10 |
 | Serie A | 1,33 | 5,2 – 4,17 | 3,9 | 0,21 |
 | Bundesliga | 1,58 | 5,57 – 4,15 | 4,05 | 0,15 |
 | Ligue 1 | 1,40 | 4,8 – 4,48 | 3,8 | 0,33 |
-| Champions | 1,55 | 5,42 – 4,10 | 3,8 | 0,17 |
+| Champions | 1,55 | 5,33 – 4,04 | 3,44 | 0,14 |
 
 ## Actualizar los datos
 
@@ -64,4 +68,4 @@ python3 modelo/ajuste.py
 
 Son probabilidades, no certezas. El modelo no sabe de lesiones ni de noticias. Si apuestas, pon un límite.
 
-Datos: clasificaciones a 8 de diciembre de 2026.
+Datos: clasificaciones y estadísticas a 8 de diciembre de 2026. Medias de LaLiga y Champions de la temporada 2026/27; las del resto de ligas, de 2024/25 y 2025/26.
